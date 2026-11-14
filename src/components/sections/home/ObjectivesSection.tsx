@@ -13,14 +13,9 @@ export function ObjectivesSection() {
     <section className="space-y-8">
       <div className="flex flex-wrap items-baseline justify-between gap-4">
         <div>
-          <div className="flex items-center gap-2">
-            <span className="font-mono text-xs font-bold text-[var(--accent-oxford)]">
-              SEC. {objectives.number} //
-            </span>
-            <h2 className="font-serif text-3xl sm:text-4xl font-black text-[var(--ink-primary)]">
-              {objectives.title}
-            </h2>
-          </div>
+          <h2 className="font-serif text-3xl sm:text-4xl font-black text-[var(--ink-primary)]">
+            {objectives.title}
+          </h2>
           <p className="font-mono text-xs sm:text-sm text-[var(--ink-secondary)] mt-1">
             {objectives.subtitle}
           </p>
@@ -44,9 +39,6 @@ export function ObjectivesSection() {
             <div className="flex items-center justify-between mb-3">
               <span className="w-8 h-8 rounded-lg bg-[var(--surface-subtle)] border-2 border-[var(--border-paper)] font-mono text-xs font-black text-[var(--accent-oxford)] flex items-center justify-center">
                 {item.id.padStart(2, "0")}
-              </span>
-              <span className="text-[10px] font-mono uppercase text-[var(--ink-muted)]">
-                GOAL // SPEC
               </span>
             </div>
 

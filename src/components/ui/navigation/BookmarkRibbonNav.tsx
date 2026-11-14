@@ -33,9 +33,9 @@ export const BOOKMARKS: BookmarkItem[] = [
   {
     href: "/",
     enTitle: "Overview",
-    arTitle: "الفهرس العام",
-    enCode: "Ch. I",
-    arCode: "باب ١",
+    arTitle: "الرئيسية",
+    enCode: "01",
+    arCode: "٠١",
     icon: BookOpen,
     ribbonColor: "bg-[#D97736]", // Terracotta / amber silk
     darkRibbonColor: "dark:bg-[#C06020]",
@@ -47,8 +47,8 @@ export const BOOKMARKS: BookmarkItem[] = [
     href: "/academics",
     enTitle: "Courses",
     arTitle: "المقررات",
-    enCode: "Ch. II",
-    arCode: "باب ٢",
+    enCode: "02",
+    arCode: "٠٢",
     icon: GitBranch,
     ribbonColor: "bg-[#2B4C7E]", // Oxford navy
     darkRibbonColor: "dark:bg-[#3B66A3]",
@@ -60,8 +60,8 @@ export const BOOKMARKS: BookmarkItem[] = [
     href: "/attendance-safety",
     enTitle: "Safety & Risk",
     arTitle: "الحضور والخطر",
-    enCode: "Ch. III",
-    arCode: "باب ٣",
+    enCode: "03",
+    arCode: "٠٣",
     icon: ShieldAlert,
     ribbonColor: "bg-[#C4432B]", // Sealing wax crimson
     darkRibbonColor: "dark:bg-[#D9553B]",
@@ -73,8 +73,8 @@ export const BOOKMARKS: BookmarkItem[] = [
     href: "/intelligence",
     enTitle: "AI & Career",
     arTitle: "الذكاء والمذاكرة",
-    enCode: "Ch. IV",
-    arCode: "باب ٤",
+    enCode: "04",
+    arCode: "٠٤",
     icon: Sparkles,
     ribbonColor: "bg-[#2E6F40]", // Scholar sage
     darkRibbonColor: "dark:bg-[#3D8F55]",
@@ -86,8 +86,8 @@ export const BOOKMARKS: BookmarkItem[] = [
     href: "/ecosystem",
     enTitle: "Ecosystem",
     arTitle: "الفرص والنطاق",
-    enCode: "Ch. V",
-    arCode: "باب ٥",
+    enCode: "05",
+    arCode: "٠٥",
     icon: Layers,
     ribbonColor: "bg-[#6A4786]", // Royal purple
     darkRibbonColor: "dark:bg-[#855CA6]",
@@ -99,8 +99,8 @@ export const BOOKMARKS: BookmarkItem[] = [
     href: "/privacy",
     enTitle: "Student Vault",
     arTitle: "الخصوصية والحوكمة",
-    enCode: "Ch. VI",
-    arCode: "باب ٦",
+    enCode: "06",
+    arCode: "٠٦",
     icon: Lock,
     ribbonColor: "bg-[#333A44]", // Scholar graphite
     darkRibbonColor: "dark:bg-[#454E5B]",

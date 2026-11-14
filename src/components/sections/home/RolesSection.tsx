@@ -25,15 +25,10 @@ export function RolesSection() {
   return (
     <section className="space-y-8">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="flex items-center gap-2">
-          <span className="font-mono text-xs font-bold text-[var(--accent-oxford)]">
-            SEC. {dict.s3_roles.number} //
-          </span>
-          <h2 className="font-serif text-3xl sm:text-4xl font-black text-[var(--ink-primary)]">
-            {dict.s3_roles.title}
-          </h2>
-        </div>
-        <ArchivalStamp variant="oxford">4 KEY ROLES</ArchivalStamp>
+        <h2 className="font-serif text-3xl sm:text-4xl font-black text-[var(--ink-primary)]">
+          {dict.s3_roles.title}
+        </h2>
+        <ArchivalStamp variant="oxford">{dict.s3_roles.stamp}</ArchivalStamp>
       </div>
 
       {/* Physical Folder Subject Tabs */}

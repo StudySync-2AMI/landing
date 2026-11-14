@@ -25,7 +25,7 @@ export function PageHeader({
 
       <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
         <span className="font-mono text-xs font-bold tracking-wider text-[var(--accent-terracotta)]">
-          DOC. REF // {code}
+          {code}
         </span>
         {stamp && <ArchivalStamp variant="terracotta">{stamp}</ArchivalStamp>}
       </div>

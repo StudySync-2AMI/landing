@@ -53,9 +53,6 @@ export function Header() {
                 <span className="font-serif text-xl sm:text-2xl md:text-3xl font-black tracking-tight text-[var(--ink-primary)]">
                   StudySync
                 </span>
-                <span className="font-mono text-[8px] sm:text-[9px] font-black uppercase text-[var(--accent-terracotta)]">
-                  v1.0
-                </span>
               </div>
 
               {/* Handwritten micro-annotation with RTL-mirrored CornerPointer */}

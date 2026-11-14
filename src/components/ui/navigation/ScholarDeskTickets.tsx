@@ -87,7 +87,7 @@ export function ScholarDeskTickets({ className = "" }: { className?: string }) {
         {/* Top Half: Sign In (Oxford Navy Stationery Ink) */}
         <Link
           href="/signin"
-          className={`group relative flex-1 flex items-center justify-between px-2 rounded-t-[4px] transition-all cursor-pointer ${
+          className={`group relative flex-1 flex items-center px-2.5 rounded-t-[4px] transition-all cursor-pointer ${
             isSignIn
               ? "bg-[#234575]/15 dark:bg-[#234575]/35 text-[#132A4B] dark:text-[#B4D2FF] font-black"
               : "text-[#234575] dark:text-[#88B2F8] hover:bg-[#234575]/10 font-bold"
@@ -99,7 +99,6 @@ export function ScholarDeskTickets({ className = "" }: { className?: string }) {
             <LogIn className="w-2.5 h-2.5 shrink-0 transition-transform group-hover:scale-110" />
             <span className="font-serif text-[10px] tracking-tight whitespace-nowrap leading-none">{dict.nav.signIn}</span>
           </div>
-          <span className={`font-mono text-[8px] font-black leading-none ${isSignIn ? "opacity-100" : "opacity-70"}`}>01</span>
         </Link>
 
         {/* Horizontal Perforated Receipt Cut Line */}
@@ -111,7 +110,7 @@ export function ScholarDeskTickets({ className = "" }: { className?: string }) {
         {/* Bottom Half: Register / Enroll (Terracotta Seal Ink) */}
         <Link
           href="/signup"
-          className={`group relative flex-1 flex items-center justify-between px-2 rounded-b-[4px] transition-all cursor-pointer ${
+          className={`group relative flex-1 flex items-center px-2.5 rounded-b-[4px] transition-all cursor-pointer ${
             isSignUp
               ? "bg-[#B93815]/15 dark:bg-[#B93815]/35 text-[#822409] dark:text-[#FFB59E] font-black"
               : "text-[#B93815] dark:text-[#FF8A65] hover:bg-[#B93815]/10 font-bold"
@@ -123,7 +122,6 @@ export function ScholarDeskTickets({ className = "" }: { className?: string }) {
             <UserPlus className="w-2.5 h-2.5 shrink-0 transition-transform group-hover:scale-110" />
             <span className="font-serif text-[10px] tracking-tight whitespace-nowrap leading-none">{dict.nav.signUp}</span>
           </div>
-          <span className={`font-mono text-[8px] font-black leading-none ${isSignUp ? "opacity-100" : "opacity-70"}`}>02</span>
         </Link>
       </div>
 
@@ -135,13 +133,12 @@ export function ScholarDeskTickets({ className = "" }: { className?: string }) {
         }`}
       >
         <div
-          className={`w-9 h-9 sm:h-10 flex flex-col items-center justify-between pb-2 pt-1 border-x border-white/25 dark:border-white/10 shadow-[0_4px_14px_rgba(0,0,0,0.3)] dark:shadow-[0_4px_18px_rgba(0,0,0,0.6)] ${
+          className={`w-9 h-7 sm:h-8 flex flex-col items-center justify-center pb-1.5 pt-1 border-x border-white/25 dark:border-white/10 shadow-[0_4px_14px_rgba(0,0,0,0.3)] dark:shadow-[0_4px_18px_rgba(0,0,0,0.6)] ${
             isSignIn ? "bg-[#234575] dark:bg-[#325A96] text-[#EBF3FF]" : "bg-[#D97736] dark:bg-[#C06020] text-[#FFF6E9]"
           }`}
-          style={{ clipPath: "polygon(0 0, 100% 0, 100% calc(100% - 7px), 50% 100%, 0 calc(100% - 7px))" }}
+          style={{ clipPath: "polygon(0 0, 100% 0, 100% calc(100% - 6px), 50% 100%, 0 calc(100% - 6px))" }}
         >
-          <span className="font-mono text-[8px] font-black tracking-widest leading-none">{isSignIn ? "01" : "02"}</span>
-          <span className="font-serif text-[7.5px] font-black uppercase tracking-tight leading-none opacity-90">{isSignIn ? "IN" : "REG"}</span>
+          <span className="font-serif text-[8px] font-black uppercase tracking-tight leading-none opacity-90">{isSignIn ? "IN" : "REG"}</span>
         </div>
       </div>
     </div>

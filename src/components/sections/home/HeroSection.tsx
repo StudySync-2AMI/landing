@@ -63,7 +63,7 @@ export function HeroSection() {
           {/* Scrapbook CTA Buttons with Bulletproof Contrast */}
           <div className="flex flex-wrap items-center gap-3.5 sm:gap-4 pt-2">
             <a
-              href="#modules"
+              href="#story"
               className="group scrapbook-btn bg-[#E86A46] text-white hover:bg-[#D45936] dark:bg-[#E86A46] dark:hover:bg-[#D45936] border-2 border-[var(--border-paper)] dark:border-[#FF8A65] text-sm sm:text-base px-5 py-3 shadow-[4px_4px_0px_var(--shadow-anchor)] dark:shadow-[4px_4px_0px_#0A0D12] active:translate-x-0.5 active:translate-y-0.5 active:shadow-[2px_2px_0px_var(--shadow-anchor)]"
             >
               <span className="font-serif font-bold text-white">

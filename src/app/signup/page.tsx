@@ -4,7 +4,7 @@ import React from "react";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { PageHeader } from "@/ui/PageHeader";
-import { AuthDossierSection } from "@/components/sections/auth/AuthDossierSection";
+import { SignUpSection } from "@/components/sections/auth/SignUpSection";
 import { useLanguage } from "@/context/LanguageContext";
 
 export default function SignUpPage() {
@@ -22,7 +22,7 @@ export default function SignUpPage() {
           subtitle={dict.pageHeaders.signUp.subtitle}
         />
 
-        <AuthDossierSection initialMode="signup" />
+        <SignUpSection />
       </main>
 
       <Footer />

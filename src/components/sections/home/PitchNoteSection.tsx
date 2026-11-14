@@ -60,24 +60,6 @@ export function PitchNoteSection() {
         <Tape color="striped" rotation="slight-right" position="top-center" />
         <PaperClip color="brass" size="md" className="start-6 -top-3.5" />
 
-        {/* Top Header: Archival Docket Number & Registrar Postmark Seal */}
-        <div className="flex items-center justify-between gap-3 mb-4 flex-wrap">
-          <div className="flex items-center gap-2">
-            <div className="flex items-center gap-1.5 px-2.5 py-0.5 rounded border-2 border-[var(--border-paper)] dark:border-[#4B5565] bg-[#FAF0CB] dark:bg-[#2A2415] text-[var(--ink-primary)] dark:text-[#F3EFE6] shadow-[1.5px_1.5px_0px_var(--shadow-anchor)]">
-              <PushPin size="sm" inline color="brass" className="-ms-0.5 me-1" />
-              <span className="font-mono text-[10px] sm:text-[11px] font-black uppercase">
-                {dict.hero.pitchDocketNumber}
-              </span>
-            </div>
-          </div>
-
-          {/* Distressed Red Registrar Seal */}
-          <div className="flex items-center gap-1.5 font-mono text-[9px] sm:text-[10px] font-black uppercase tracking-wider text-[var(--accent-terracotta)] border-2 border-dashed border-[var(--accent-terracotta)]/70 px-2.5 py-0.5 rounded rotate-1 shadow-xs">
-            <Award className="w-3.5 h-3.5 text-[var(--accent-terracotta)] shrink-0" />
-            <span>{dict.hero.pitchExecutiveStamp}</span>
-          </div>
-        </div>
-
         {/* Giant Decorative Opening Quote Mark */}
         <div
           aria-hidden="true"

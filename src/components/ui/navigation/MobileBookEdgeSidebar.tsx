@@ -183,9 +183,6 @@ export function MobileBookEdgeSidebar() {
                   </div>
                 )}
               </div>
-              <span className="font-mono text-[8px] font-black text-[#E5BE54]/70 tracking-wider shrink-0 mb-1">
-                v1.0
-              </span>
             </div>
           </div>
         </>

@@ -4,7 +4,7 @@ import React from "react";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { PageHeader } from "@/ui/PageHeader";
-import { AuthDossierSection } from "@/components/sections/auth/AuthDossierSection";
+import { SignInSection } from "@/components/sections/auth/SignInSection";
 import { useLanguage } from "@/context/LanguageContext";
 
 export default function SignInPage() {
@@ -22,7 +22,7 @@ export default function SignInPage() {
           subtitle={dict.pageHeaders.signIn.subtitle}
         />
 
-        <AuthDossierSection initialMode="signin" />
+        <SignInSection />
       </main>
 
       <Footer />

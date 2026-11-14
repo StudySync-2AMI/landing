@@ -8,47 +8,48 @@ import { cn } from "@/lib/utils";
 
 export function NotebookTabsNav() {
   const pathname = usePathname();
-  const { language } = useLanguage();
+  const { dict } = useLanguage();
+  const navTabs = dict.nav.tabs;
 
   const tabs = [
     {
       href: "/",
-      label: language === "ar" ? "الفهرس العام" : "Overview",
+      label: navTabs.home,
       activeBg: "bg-[#FAF0CB] text-[var(--ink-primary)] border-[var(--border-paper)]",
       inactiveBg: "bg-[var(--surface-subtle)] text-[var(--ink-secondary)]",
       tag: "01",
     },
     {
       href: "/academics",
-      label: language === "ar" ? "المقررات والجداول" : "Academics",
+      label: navTabs.academics,
       activeBg: "bg-[#D8E2EC] text-[#132738] border-[var(--border-paper)]",
       inactiveBg: "bg-[var(--surface-subtle)] text-[var(--ink-secondary)]",
       tag: "02",
     },
     {
       href: "/attendance-safety",
-      label: language === "ar" ? "الحضور والخطر" : "Safety & Risk",
+      label: navTabs.attendance,
       activeBg: "bg-[#F8D6C0] text-[#4A1F0D] border-[var(--border-paper)]",
       inactiveBg: "bg-[var(--surface-subtle)] text-[var(--ink-secondary)]",
       tag: "03",
     },
     {
       href: "/intelligence",
-      label: language === "ar" ? "الذكاء والمذاكرة" : "AI & Career",
+      label: navTabs.intelligence,
       activeBg: "bg-[#E6E0F0] text-[#2F1F45] border-[var(--border-paper)]",
       inactiveBg: "bg-[var(--surface-subtle)] text-[var(--ink-secondary)]",
       tag: "04",
     },
     {
       href: "/ecosystem",
-      label: language === "ar" ? "الفرص والنطاق" : "Ecosystem",
+      label: navTabs.ecosystem,
       activeBg: "bg-[#D1E8D1] text-[#1E3A24] border-[var(--border-paper)]",
       inactiveBg: "bg-[var(--surface-subtle)] text-[var(--ink-secondary)]",
       tag: "05",
     },
     {
       href: "/privacy",
-      label: language === "ar" ? "المساحة الخاصة" : "Vault & Privacy",
+      label: navTabs.privacy,
       activeBg: "bg-[var(--surface-docket)] text-[var(--ink-primary)] border-[var(--border-paper)]",
       inactiveBg: "bg-[var(--surface-subtle)] text-[var(--ink-secondary)]",
       tag: "06",

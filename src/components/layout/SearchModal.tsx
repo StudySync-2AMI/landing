@@ -116,15 +116,15 @@ export function SearchModal({ isOpen, onClose }: SearchModalProps) {
             ))
           ) : (
             <div className="p-8 text-center text-xs text-[var(--ink-muted)]">
-              {language === "ar" ? "لا توجد نتائج مطابقة لبحثك" : "No results matching your query"}
+              {dict.nav.searchNoResults}
             </div>
           )}
         </div>
 
         <div className="px-4 py-2 bg-[var(--surface-subtle)] border-t border-[var(--border-stone)] flex items-center justify-between text-[11px] text-[var(--ink-muted)]">
-          <span>{language === "ar" ? "ESC للإغلاق" : "Press ESC to close"}</span>
+          <span>{dict.nav.searchEscClose}</span>
           <span className="flex items-center gap-1 font-mono">
-            <BookOpen className="w-3.5 h-3.5" /> 19 {language === "ar" ? "قسماً مفهرساً" : "Sections"}
+            <BookOpen className="w-3.5 h-3.5" /> 19 {dict.nav.searchSectionsCount}
           </span>
         </div>
       </div>

@@ -16,49 +16,60 @@
     "value": "Value Proposition",
     "searchPlaceholder": "Search project specs & system details...",
     "searchButton": "Search",
-    "quickNav": "Notebook Index",
+    "searchSectionsCount": "Sections Indexed",
+    "searchNoResults": "No results matching your query",
+    "searchEscClose": "Press ESC to close",
+    "quickNav": "Platform Navigation",
     "print": "Print Specification",
-    "themeLight": "Day Study Notebook",
-    "themeDark": "Night Desk Notebook",
+    "themeLight": "Day Theme",
+    "themeDark": "Night Theme",
     "switchLang": "العربية",
-    "academicAtelier": "academic atelier",
+    "academicAtelier": "Smart Academic Platform",
     "signIn": "Sign In",
-    "signUp": "Register",
+    "signUp": "Create Account",
     "authButton": "Sign In / Register",
-    "readerPass": "Reader Pass",
-    "scholarBadge": "Active Scholar",
-    "signOut": "Relinquish Session",
-    "myDossier": "Scholar Dossier",
-    "scholarIdPrefix": "ID: "
+    "readerPass": "Student & Faculty ID",
+    "scholarBadge": "Verified Account",
+    "signOut": "Sign Out",
+    "myDossier": "Academic Profile",
+    "scholarIdPrefix": "ID: ",
+    "tabs": {
+      "home": "Overview",
+      "academics": "Academics",
+      "attendance": "Safety & Risk",
+      "intelligence": "AI & Career",
+      "ecosystem": "Ecosystem",
+      "privacy": "Vault & Privacy"
+    }
   },
   "hero": {
-    "greeting": "hello, we are",
+    "greeting": "Welcome to",
     "subheadline1": "We make learning",
     "subheadlineSmart": "smart",
     "subheadlineAnd": "&",
     "subheadlineUnified": "unified.",
-    "welcomeAnnotation": "welcome in – stay a while, flip through the live system",
+    "welcomeAnnotation": "smart university platform – explore features & live interactive modules",
     "badge": "Comprehensive Smart University System • Version 1.0",
     "title": "StudySync",
     "tagline": "Intelligent Integrated Academic Platform for University Journey Management",
     "description": "A unified academic platform integrating courses, attendance, academic calendar, early risk warnings, and AI-powered career track guidance.",
     "pitchLabel": "One-Sentence Pitch:",
     "pitchText": "A unified platform that guides the student on what they can study, what best matches their career track, what urgent tasks require action, and alerts them before any academic risk, all within one centralized hub.",
-    "pitchDocketNumber": "CHARTER // SPEC.00-PITCH",
-    "pitchExecutiveStamp": "ACCREDITED THESIS • VERIFIED",
-    "pitchAnnotation": "the unified philosophy of StudySync in one sentence",
+    "pitchDocketNumber": "Platform Vision in One Sentence",
+    "pitchExecutiveStamp": "STUDYSYNC VISION • UNIFIED",
+    "pitchAnnotation": "the unified essence of StudySync in one sentence",
     "pitchPillars": {
-      "academic": { "label": "01. What To Study", "desc": "Prerequisite paths & degree progress" },
-      "career": { "label": "02. Career Track", "desc": "AI-guided elective matching" },
-      "urgent": { "label": "03. Urgent Action", "desc": "High-priority milestone alerts" },
-      "safety": { "label": "04. Risk Shield", "desc": "Early attendance & GPA safeguards" }
+      "academic": { "label": "What To Study", "desc": "Prerequisite paths & degree progress" },
+      "career": { "label": "Career Track", "desc": "AI-guided elective matching for job market" },
+      "urgent": { "label": "Urgent Tasks", "desc": "Unified calendar & deadline alerts" },
+      "safety": { "label": "Academic Safety", "desc": "Early warning for attendance & 75% rule" }
     },
     "exploreBtn": "Explore System Details",
-    "browseBtn": "Browse the scrapbook",
-    "printBtn": "Download Spec PDF",
+    "browseBtn": "Explore How It Works",
+    "printBtn": "System Guide",
     "scopeBtn": "Implementation Scope",
-    "quickCatalog": "Quick Catalog Slips",
-    "orbitCaption": "a few systems in our orbit 🪐",
+    "quickCatalog": "Quick Navigation",
+    "orbitCaption": "an integrated system powering your campus journey ✨",
     "orbitNodes": {
       "coreHub": "STUDYSYNC CORE",
       "coreSub": "6 Integrated Subsystems",
@@ -104,8 +115,9 @@
   },
   "s3_roles": {
     "number": "03",
-    "title": "System Users & Roles",
-    "subtitle": "Dedicated permissions tailored for every stakeholder in the academic ecosystem",
+    "stamp": "Campus Roles",
+    "title": "One Platform Uniting All 4 Campus Stakeholders",
+    "subtitle": "Tailored interfaces and workflows designed for seamless academic collaboration",
     "roles": [
       {
         "id": "student",
@@ -598,48 +610,99 @@
     "arPitch": "منصة تخبر الطالب بما يستطيع دراسته، وما الأنسب لمساره المهني، وما المطلوب منه حاليًا، وما إذا كان معرضًا لمشكلة أكاديمية، مع جمع كل مواده ومواعيده وتنبيهاته في مكان واحد.",
     "enPitch": "A unified platform that guides the student on what they can study, what best matches their career track, what urgent tasks require action, and alerts them before any academic risk, all within one centralized hub."
   },
+  "homeStory": {
+    "badge": "The Problem & The Solution",
+    "title": "Why Did We Build StudySync?",
+    "subtitle": "Because university life shouldn't be scattered across a dozen chaotic apps and chats",
+    "annotation": "Traditional campus chaos vs. unified StudySync experience",
+    "stamp": "REAL TRANSFORMATION",
+    "before": {
+      "badge": "Traditional Fragmented Setup",
+      "title": "Scattered Daily Workflow & Sudden Surprises",
+      "points": [
+        {
+          "title": "Lost Slides & Scrambled Lectures",
+          "desc": "Course files fragmented across Telegram channels, WhatsApp groups, and chaotic Drive links."
+        },
+        {
+          "title": "Paper Attendance & Proxy Signing",
+          "desc": "Inaccurate paper rosters, leading to surprise absence warnings or sudden 75% deprivation from finals."
+        },
+        {
+          "title": "Clueless Course Registration",
+          "desc": "Blindly picking electives without knowing if they actually map to real career paths after graduation."
+        },
+        {
+          "title": "Pre-Exam Cramming Chaos",
+          "desc": "Hundreds of unorganized slides before midterms with zero reliable practice questions or summaries."
+        }
+      ]
+    },
+    "after": {
+      "badge": "With StudySync",
+      "title": "One Unified Intelligent Operating System",
+      "points": [
+        {
+          "title": "All Courses & Official Updates in One Screen",
+          "desc": "Lecture slides, lab files, assignments, and verified professor announcements published in real time."
+        },
+        {
+          "title": "Dynamic QR Attendance & Early Safety Shield",
+          "desc": "15-second rotating cryptographic tokens preventing proxy signing with an exact live absence countdown."
+        },
+        {
+          "title": "Prerequisite Graph & AI Career Guidance",
+          "desc": "Elective recommendations algorithmically matched to actual industry requirements (AI, Software, Cyber)."
+        },
+        {
+          "title": "Smart Assistant for Midterm & Final Prep",
+          "desc": "Strict lecture slide summarizer producing diagnostic practice quizzes and high-yield flashcards in seconds."
+        }
+      ]
+    }
+  },
   "homeDesk": {
-    "title": "Interactive Academic Scrapbook Desk",
-    "subtitle": "Tilted sticky notes, checklist tasks, and registrar stamp dispenser",
-    "stamp": "SCRAPBOOK TOOLKIT"
+    "title": "Quick Study Notepad",
+    "subtitle": "Jot down urgent academic tasks and test interactive registrar stamps",
+    "stamp": "INTERACTIVE SANDBOX"
   },
   "homeObjectives": {
     "annotation": "10 strategic pillars for student success"
   },
   "homeChapters": {
-    "title": "Academic Chapters Directory",
-    "subtitle": "Navigate to any chapter for detailed architecture & live tools:",
-    "stamp": "CHAPTER INDEX",
+    "title": "Explore Dedicated System Hubs",
+    "subtitle": "Navigate to interactive architectures and live simulators for each module:",
+    "stamp": "PLATFORM HUBS",
     "items": [
       {
         "id": "academics",
-        "chapter": "CHAPTER II",
+        "chapter": "MODULE I",
         "title": "Courses & Prerequisites",
-        "desc": "DAG Syllabus Graph & Labs",
+        "desc": "Prerequisite DAG graph, syllabus hierarchy & calendar",
         "href": "/academics",
         "accent": "oxford"
       },
       {
         "id": "attendance",
-        "chapter": "CHAPTER III",
-        "title": "Attendance & Risk Matrix",
-        "desc": "Dynamic QR & 3-Tier Alert",
+        "chapter": "MODULE II",
+        "title": "Smart Attendance & Safety",
+        "desc": "Dynamic rotating QR codes & live 75% deprivation simulator",
         "href": "/attendance-safety",
         "accent": "terracotta"
       },
       {
         "id": "intelligence",
-        "chapter": "CHAPTER IV",
-        "title": "AI & Career Engine",
-        "desc": "k-NN Tracks & Quiz Generator",
+        "chapter": "MODULE III",
+        "title": "AI Intelligence & Study Tools",
+        "desc": "k-NN career track recommender & lecture slide summarizer",
         "href": "/intelligence",
         "accent": "sage"
       },
       {
         "id": "ecosystem",
-        "chapter": "CHAPTER V",
-        "title": "Opportunity & Scope",
-        "desc": "Internships & FAQ Dossier",
+        "chapter": "MODULE IV",
+        "title": "Opportunities & Ecosystem",
+        "desc": "Industry internships (ITI / Creativa) & operational scope",
         "href": "/ecosystem",
         "accent": "amber"
       }
@@ -677,16 +740,16 @@
       "subtitle": "Institutional privacy charter, zero-access personal academic workspace, and strict zero-telemetry geofencing policies."
     },
     "signIn": {
-      "code": "AUTH-SIGN-01",
-      "stamp": "READER ACCESS",
-      "title": "Scholar Dossier Sign In",
-      "subtitle": "Inscribe your university credentials to enter your active academic ledger, courses, and schedules."
+      "code": "SIGN IN",
+      "stamp": "STUDYSYNC",
+      "title": "Sign In to StudySync",
+      "subtitle": "Enter your official university credentials to access your courses, schedule, and attendance."
     },
     "signUp": {
-      "code": "AUTH-MAT-02",
-      "stamp": "NEW MATRICULATION",
-      "title": "Academic Scholar Matriculation",
-      "subtitle": "Register your student profile to synchronize course requirements, safety rules, and AI guidance tracks."
+      "code": "REGISTER",
+      "stamp": "STUDYSYNC",
+      "title": "Create a StudySync Account",
+      "subtitle": "Register your student or faculty profile to synchronize courses, schedules, and career roadmaps."
     }
   },
   "privacyPage": {
@@ -723,9 +786,9 @@
     "reset": "Reset Default Scenario"
   },
   "academicHeatmap": {
-    "title": "Little by little",
-    "subtitle": "482 academic interactions (lecture check-ins, lab quizzes, AI summary reviews)",
-    "ledger": "Academic Ledger",
+    "title": "Academic Activity & Daily Momentum",
+    "subtitle": "482 verified academic interactions (lecture check-ins, lab quizzes, AI summary reviews)",
+    "ledger": "Academic Activity Ledger",
     "interactions": "interactions",
     "onWeek": "on Week",
     "months": ["Oct", "Nov", "Dec", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep"],
@@ -734,19 +797,19 @@
     "more": "More"
   },
   "interactiveDrawer": {
-    "title": "Things I've been building",
-    "subtitle": "Core operational modules solving university fragmentation",
-    "drawerLink": "the whole drawer",
-    "activeSpec": "ACTIVE SPEC",
-    "openSpec": "Open Module Specification",
-    "versionStamp": "StudySync Archival System v1.0",
+    "title": "Core Platform Engines: Smart Tools for Your Semester",
+    "subtitle": "Four practical engines built to resolve everyday university friction:",
+    "drawerLink": "Explore all engines",
+    "activeSpec": "LIVE PREVIEW",
+    "openSpec": "Explore Feature Details",
+    "versionStamp": "StudySync Campus Platform",
     "modules": {
       "attendance": {
         "title": "Dynamic QR & Anti-Proxy Engine",
         "category": "Security & Attendance",
         "subtitle": "rotating tokens, location perimeter, proxy mitigation",
         "description": "A military-grade dynamic QR session engine rotating every 15 seconds. Prevents attendance proxy fraud via screen recording, screenshot forwarding, or off-campus proxy check-ins.",
-        "diagramLabel": "Architecture Artifact — Dynamic QR Verification Pipeline",
+        "diagramLabel": "Dynamic QR Verification Flow",
         "metrics": [
           { "label": "Rotation Cycle", "value": "15s" },
           { "label": "Fraud Attempt Rate", "value": "<0.01%" },
@@ -759,7 +822,7 @@
         "category": "Predictive Analytics",
         "subtitle": "three-tier warning trigger, priority weighting equation",
         "description": "Calculates composite Priority Score across attendance deprivation limits and grade dipping. Automatically triggers proactive nudges to students and academic advisors before formal course deprivation.",
-        "diagramLabel": "Logic Artifact — Priority Score & Deprivation Decision Tree",
+        "diagramLabel": "Early Risk Calculation Flow",
         "metrics": [
           { "label": "Warning Tiers", "value": "3 Levels" },
           { "label": "Intervention Lead", "value": "3 Weeks" },
@@ -772,7 +835,7 @@
         "category": "Machine Learning",
         "subtitle": "k-NN profile matching, course-track synergy matrix",
         "description": "Matches student academic strengths, past elective performance, and career aspirations with market-aligned course tracks (AI, Full-Stack, Cyber, Cloud, Embedded).",
-        "diagramLabel": "Model Artifact — Student Vector vs Career Embeddings",
+        "diagramLabel": "Career Track Skill Matching Flow",
         "metrics": [
           { "label": "Match Precision", "value": "96.4%" },
           { "label": "Career Profiles", "value": "12 Tracks" },
@@ -785,7 +848,7 @@
         "category": "Generative AI",
         "subtitle": "lecture summarizer, diagnostic quizzes, adaptive planner",
         "description": "Generates structured lecture takeaways, flashcards, and diagnostic exam prep questions straight from accredited course lecture slides.",
-        "diagramLabel": "Pipeline Artifact — Lecture Parsing to Flashcard Generation",
+        "diagramLabel": "Slide Summarization & Quiz Flow",
         "metrics": [
           { "label": "Summarization Speed", "value": "4.2s" },
           { "label": "Question Diversity", "value": "MCQ + Short" },
@@ -807,20 +870,20 @@
       { "text": "Generate diagnostic quiz for OS Midterm", "done": false }
     ],
     "stampPresets": [
-      { "id": "approved", "text": "APPROVED // DEAN" },
+      { "id": "approved", "text": "OFFICIALLY APPROVED" },
       { "id": "honors", "text": "★ HIGH HONORS ★" },
       { "id": "verified", "text": "100% QR VERIFIED" },
       { "id": "risk", "text": "EARLY RISK DETECTED" }
     ]
   },
   "sidebar": {
-    "folioIndex": "FOLIO INDEX",
-    "openFolio": "Open Book Index",
+    "folioIndex": "PLATFORM MENU",
+    "openFolio": "Open Platform Menu",
     "close": "Close",
     "active": "ACT",
-    "tip": "tap any bookmark to flip chapters",
+    "tip": "Select any section to navigate",
     "brandArabic": "ستادي سينك",
-    "readerFolio": "SCHOLAR FOLIO"
+    "readerFolio": "ACADEMIC PROFILE"
   },
   "footer": {
     "copyright": "All Rights Reserved © StudySync - Academic Project Specification",
@@ -830,54 +893,56 @@
     "vaultBadge": "Zero-Knowledge Vault"
   },
   "auth": {
-    "dossierNumber": "MATRICULATION // DOSSIER NO. 2026-SS",
-    "stampVerified": "AUTHORIZED SCHOLAR // VERIFIED",
-    "signInTab": "01. Reader Sign In",
-    "signUpTab": "02. New Matriculation",
-    "signInTitle": "Access Academic Dossier",
-    "signInSubtitle": "Inscribe your institutional credentials to enter your active academic ledger.",
-    "signUpTitle": "Matriculate New Scholar",
-    "signUpSubtitle": "Register your student profile to synchronize courses, schedules, and career roadmaps.",
-    "emailLabel": "ACADEMIC ID // INSTITUTIONAL EMAIL",
+    "dossierNumber": "ACADEMIC PROFILE 2026",
+    "stampVerified": "VERIFIED UNIVERSITY ACCOUNT",
+    "signInTab": "Sign In",
+    "signUpTab": "Create Account",
+    "signInTitle": "Sign In",
+    "signInSubtitle": "Enter your university email and password to access your courses and schedule.",
+    "signUpTitle": "Create an Account",
+    "signUpSubtitle": "Create your academic account to track attendance, courses, AI study tools, and career roadmaps.",
+    "emailLabel": "UNIVERSITY ID OR EMAIL",
     "emailPlaceholder": "e.g. s4410298@univ.edu.sa or scholar@studysync.edu",
-    "passwordLabel": "CIPHER // ENCRYPTED PASSCODE",
+    "passwordLabel": "PASSWORD",
     "passwordPlaceholder": "••••••••••••",
-    "fullNameLabel": "FULL LEGAL ACADEMIC NAME",
+    "fullNameLabel": "FULL NAME",
     "fullNamePlaceholder": "e.g. Tariq Al-Mansour or Sara Smith",
-    "roleLabel": "ACADEMIC AFFILIATION & ROLE",
+    "roleLabel": "ACADEMIC ROLE",
     "roles": {
-      "student": "Undergraduate Scholar (Student)",
-      "teachingAssistant": "Academic Tutor / TA",
-      "professor": "Faculty Instructor / Doctor",
-      "advisor": "Academic Guidance Counselor"
+      "student": "Undergraduate Student",
+      "teachingAssistant": "Teaching Assistant (TA)",
+      "professor": "Faculty Professor",
+      "advisor": "Academic Advisor"
     },
-    "facultyLabel": "COLLEGE / SPECIALIZED DEPARTMENT",
+    "facultyLabel": "COLLEGE / DEPARTMENT",
     "facultyPlaceholder": "e.g. College of Computing & AI",
-    "rememberMe": "Preserve Reader Session on this Desk",
-    "forgotPassword": "Lost Access Cipher? [ Request Dean Recovery ]",
-    "signInSubmit": "↵ INSCRIBE & OPEN DOSSIER",
-    "signUpSubmit": "↵ ISSUE READER PASS & MATRICULATE",
-    "orInstitutional": "INSTITUTIONAL FEDERATED SSO",
-    "ssoButton": "Enter via University Portal (Single Sign-On SAML)",
-    "guestDemo": "Quick Guest Reader Access (Demo Ledger)",
-    "securityNotice": "Protected under Zero-Access Student Privacy Governance (FERPA / Level 4 Cryptographic Vault)",
-    "haveAccount": "Already matriculated in StudySync?",
-    "noAccount": "Seeking new academic admission?",
-    "switchToSignIn": "Switch to Reader Sign In →",
-    "switchToSignUp": "Request Matriculation File →",
-    "toastSignInSuccess": "Matriculation Verified. Opening Student Dossier...",
-    "toastSignUpSuccess": "Matriculation Form Inscribed. Welcome to the StudySync Atelier!",
+    "rememberMe": "Remember me on this device",
+    "forgotPassword": "Forgot password?",
+    "forgotPasswordSent": "Password reset instructions have been dispatched to your registered university email.",
+    "signInSubmit": "Sign In",
+    "signUpSubmit": "Create Account",
+    "submitting": "Please wait...",
+    "orInstitutional": "INSTITUTIONAL SINGLE SIGN-ON",
+    "ssoButton": "Sign In via University Portal (SSO)",
+    "guestDemo": "Quick Guest Demo Access",
+    "securityNotice": "Your data is strictly encrypted and protected under student privacy governance",
+    "haveAccount": "Already have an account?",
+    "noAccount": "Don't have an account yet?",
+    "switchToSignIn": "Sign In",
+    "switchToSignUp": "Create an Account",
+    "toastSignInSuccess": "Credentials Verified. Opening Academic Profile...",
+    "toastSignUpSuccess": "Account registered successfully. Welcome to StudySync!",
     "demoName": "Tariq Al-Mansour",
     "demoFaculty": "College of Computing & AI",
-    "activeSession": "ACTIVE SCHOLAR SESSION",
-    "activeTitle": "Active Scholar Dossier Detected",
-    "activeSubtitle": "You are currently inscribed and verified in the StudySync academic ledger.",
+    "activeSession": "ACTIVE ACADEMIC SESSION",
+    "activeTitle": "Academic Profile Verified",
+    "activeSubtitle": "You are currently signed in with an active academic profile on StudySync.",
     "scholarId": "SCHOLAR ID",
     "scholarRole": "AFFILIATION",
     "facultyDept": "FACULTY / DEPT",
-    "statusVerified": "★ OFFICIALLY MATRICULATED",
-    "returnHub": "↵ Return to Study Desk",
-    "signOut": "Relinquish Desk Session",
+    "statusVerified": "★ OFFICIALLY VERIFIED",
+    "returnHub": "↵ Return to Platform Overview",
+    "signOut": "Sign Out",
     "switchAccount": "Sign In with Different ID →"
   }
 }
