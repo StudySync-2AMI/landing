@@ -34,7 +34,7 @@ export function AiTrackSection() {
   };
 
   return (
-    <section id="sec-11" className="py-12 scroll-mt-20">
+    <section id="intelligence" className="py-12 scroll-mt-24">
       <SectionHeader number={s.number} title={s.title} subtitle={s.subtitle} />
 
       <NotebookCard variant="plain" className="p-5 mb-8 border-s-4 border-s-purple-500">

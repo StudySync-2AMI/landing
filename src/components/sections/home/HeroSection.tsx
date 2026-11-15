@@ -19,7 +19,7 @@ export function HeroSection() {
   const hero = dict.hero;
 
   return (
-    <section className="relative pt-4 sm:pt-8">
+    <section id="overview" className="relative pt-4 sm:pt-8 scroll-mt-24">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
         {/* Left Column: Editorial Headline & Ledger Notes */}
         <div className="lg:col-span-7 space-y-6">

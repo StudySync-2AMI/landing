@@ -31,7 +31,7 @@ export function InteractiveDrawerSection() {
   const ActiveIcon = MODULE_ICONS[activeKey];
 
   return (
-    <section id="modules" className="relative my-10 space-y-6">
+    <section id="engines" className="relative my-10 space-y-6 scroll-mt-24">
       {/* Section Header */}
       <div className="flex flex-wrap items-baseline justify-between gap-4">
         <div>

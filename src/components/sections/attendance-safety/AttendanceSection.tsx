@@ -53,7 +53,7 @@ export function AttendanceSection() {
   };
 
   return (
-    <section id="sec-05" className="py-12 scroll-mt-20">
+    <section id="safety" className="py-12 scroll-mt-24">
       <SectionHeader number={s.number} title={s.title} subtitle={s.subtitle} />
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">

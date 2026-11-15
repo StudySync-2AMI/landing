@@ -23,7 +23,7 @@ export function RolesSection() {
   const ActiveIcon = roleIcons[selectedRole] || GraduationCap;
 
   return (
-    <section className="space-y-8">
+    <section id="roles" className="space-y-8 scroll-mt-24">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h2 className="font-serif text-3xl sm:text-4xl font-black text-[var(--ink-primary)]">
           {dict.s3_roles.title}
