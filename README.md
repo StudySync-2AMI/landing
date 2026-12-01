@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# StudySync Landing
 
-## Getting Started
+Bilingual (`ar` / `en`) marketing and documentation site for StudySync built with **Next.js 16 (App Router, Turbopack)**, **React 19**, **TypeScript**, and **Tailwind CSS v4**.
 
-First, run the development server:
+## Key Features
+
+- **Static Bilingual Routes (`/ar/*` & `/en/*`)**: Every public route is prerendered at build time via `generateStaticParams` with localized `metadata`, `canonical`, and `hreflang` alternates.
+- **SEO-Ready**: Dynamic `opengraph-image.tsx`, static `sitemap.xml`, `robots.txt`, and `SoftwareApplication` JSON-LD schema.
+- **Performance-First**: Server Component `page.tsx` files, per-locale dictionary loading on the server, `next/dynamic` for below-the-fold home sections, and `preload: false` on decorative Google Fonts.
+
+## Environment Variables
+
+Optional (falls back to `https://studysync.edu` when unset):
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+NEXT_PUBLIC_SITE_URL=https://yourdomain.com
+NEXT_PUBLIC_APP_URL=https://app.yourdomain.com
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Scripts
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Run from `landing/`:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev    # Start Next.js dev server
+npm run build  # Production build + TypeScript check + static prerender
+npm run start  # Start production server
+npm run lint   # Run ESLint
+```
 
-## Learn More
+## Documentation
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Human Docs**: [`docs/`](./docs/README.md) ([Getting Started](./docs/getting-started.md), [Architecture](./docs/architecture.md), [SEO & Localization](./docs/seo-and-i18n.md))
+- **AI Agents**: Start with [AGENTS.md](./AGENTS.md), then follow the AI-only playbooks in [`docs/agents/`](./docs/agents/):
+  - [01-architecture-and-routing.md](./docs/agents/01-architecture-and-routing.md) — `[lang]` App Router layout, Server vs Client boundaries
+  - [02-i18n-and-navigation.md](./docs/agents/02-i18n-and-navigation.md) — `locales/{en,ar}.json`, `LanguageContext`, `LocalizedLink`
+  - [03-seo-and-performance.md](./docs/agents/03-seo-and-performance.md) — `SITE_URL`, `generateMetadata`, `hreflang`, `sitemap.ts`, fonts, `next/dynamic`
+  - [04-checklist-and-commands.md](./docs/agents/04-checklist-and-commands.md) — Verification checklist before finishing any task
+  - [05-prompts.md](./docs/agents/05-prompts.md) — Reusable AI prompt templates
