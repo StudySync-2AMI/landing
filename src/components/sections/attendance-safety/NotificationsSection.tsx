@@ -37,7 +37,7 @@ export function NotificationsSection() {
             <span>{s.ruleNotice}</span>
           </div>
           <StampBadge variant="critical">
-            {language === "ar" ? "قاعدة إلزامية" : "Enforced Policy"}
+            {s.enforcedBadge}
           </StampBadge>
         </div>
       </NotebookCard>

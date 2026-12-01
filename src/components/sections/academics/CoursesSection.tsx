@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 
 export function CoursesSection() {
-  const { dict, language } = useLanguage();
+  const { dict } = useLanguage();
   const s = dict.s4_courses;
   const [activeNode, setActiveNode] = useState<string>("algo");
 
@@ -24,35 +24,35 @@ export function CoursesSection() {
       title: "Prog. Fundamentals",
       code: "CS101",
       status: "completed",
-      label: language === "ar" ? "مكتملة بنجاح" : "Passed",
+      label: s.statusPassed,
     },
     {
       id: "oop",
       title: "Object-Oriented Prog.",
       code: "CS201",
       status: "completed",
-      label: language === "ar" ? "مكتملة بنجاح" : "Passed",
+      label: s.statusPassed,
     },
     {
       id: "ds",
       title: "Data Structures",
       code: "CS301",
       status: "completed",
-      label: language === "ar" ? "مكتملة بنجاح" : "Passed",
+      label: s.statusPassed,
     },
     {
       id: "algo",
       title: "Algorithms Analysis",
       code: "CS302",
       status: "unlocked",
-      label: language === "ar" ? "مؤهلة ومفتوحة للتسجيل" : "Eligible & Unlocked",
+      label: s.statusUnlocked,
     },
     {
       id: "ai",
       title: "Artificial Intelligence",
       code: "CS401",
       status: "locked",
-      label: language === "ar" ? "مغلقة (تتطلب Algorithms)" : "Locked (Requires CS302)",
+      label: s.statusLocked,
     },
   ];
 

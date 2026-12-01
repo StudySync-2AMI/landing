@@ -19,7 +19,7 @@ export function SummaryPitchSection() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <NotebookCard variant="ruled" className="p-6 border-s-4 border-s-amber-500">
             <div className="flex items-center gap-2 mb-3 font-mono text-xs font-bold text-amber-700 dark:text-amber-400 uppercase">
-              <span>العربية (Arabic)</span>
+              <span>{s18.arabicLabel}</span>
             </div>
             <p className="text-sm md:text-base leading-relaxed text-[var(--ink-primary)] font-medium">
               {s18.arText}
@@ -44,7 +44,7 @@ export function SummaryPitchSection() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <StickyNote color="yellow" rotation="none" tape={true} className="p-6">
             <div className="font-mono text-xs font-bold text-amber-800 dark:text-amber-300 mb-2">
-              العربية (Arabic)
+              {s18.arabicLabel}
             </div>
             <blockquote className="text-base md:text-lg font-bold text-amber-950 dark:text-amber-100 leading-relaxed">
               &ldquo;{s19.arPitch}&rdquo;
@@ -70,9 +70,7 @@ export function SummaryPitchSection() {
           </div>
           <div>
             <h4 className="font-black text-sm md:text-base text-[var(--ink-primary)]">
-              {language === "ar"
-                ? "وثيقة المواصفات الأكاديمية المعتمدة"
-                : "Accredited Academic System Specification"}
+              {s18.specTitle}
             </h4>
             <p className="text-xs text-[var(--ink-secondary)]">
               StudySync Version 1.0 • Comprehensive Specification
@@ -82,7 +80,7 @@ export function SummaryPitchSection() {
 
         <StampBadge variant="approved">
           <CheckCheck className="w-4 h-4 me-1 inline" />
-          {language === "ar" ? "معتمد رسمياً" : "OFFICIALLY ACCREDITED"}
+          {s18.accreditedBadge}
         </StampBadge>
       </div>
     </div>

@@ -66,7 +66,8 @@
         "title": "Inquiries",
         "code": "06"
       }
-    }
+    },
+    "toggleLangShort": "عربي"
   },
   "hero": {
     "greeting": "Welcome to",
@@ -352,7 +353,10 @@
     "prereqDesc": "The system strictly prevents enrollment in advanced subjects before passing prerequisites, displaying explicit guidance (e.g., 'You cannot enroll in Algorithms because you have not completed Data Structures'). Concurrent corequisites (e.g., Physics 1 with Physics Lab 1) are also verified.",
     "graphTitle": "Course Dependency Graph",
     "graphDesc": "Visualizes completed courses, currently eligible courses, and locked future courses with prerequisite paths.",
-    "graphNote": "* Green courses are completed, blue is unlocked and eligible for immediate enrollment."
+    "graphNote": "* Green courses are completed, blue is unlocked and eligible for immediate enrollment.",
+    "statusPassed": "Passed",
+    "statusUnlocked": "Eligible & Unlocked",
+    "statusLocked": "Locked (Requires CS302)"
   },
   "s5_attendance": {
     "number": "05",
@@ -390,7 +394,8 @@
       "absenceCount": "Only 1 lecture remaining (Warning)",
       "seconds": "seconds",
       "threshold": "Threshold"
-    }
+    },
+    "stamp": "ANTI-PROXY DOCKET"
   },
   "s6_grades": {
     "number": "06",
@@ -454,7 +459,8 @@
         "title": "Absolute Privacy Protection",
         "desc": "The workspace is strictly visible only to the individual student. Faculty, TAs, and peers have zero access."
       }
-    ]
+    ],
+    "encryptedBadge": "Zero-Knowledge Vault"
   },
   "s8_calendar": {
     "number": "08",
@@ -493,7 +499,8 @@
         "score": "76/100",
         "status": "success"
       }
-    ]
+    ],
+    "liveBadge": "Live Auto-Update"
   },
   "s9_timetable": {
     "number": "09",
@@ -547,7 +554,8 @@
         "title": "Grades & Assessment Results",
         "desc": "Instant notice when quiz, midterm, or final marks are posted to the grade book."
       }
-    ]
+    ],
+    "enforcedBadge": "Enforced Policy"
   },
   "s11_ai_track": {
     "number": "11",
@@ -607,7 +615,11 @@
         "range": "Confidence < 50%"
       }
     ],
-    "algorithms": "Recommended Architecture: TF-IDF + One-vs-Rest Logistic Regression (ultra-fast baseline with no GPU overhead) • Linear SVM • Sentence Embeddings + Neural Networks."
+    "algorithms": "Recommended Architecture: TF-IDF + One-vs-Rest Logistic Regression (ultra-fast baseline with no GPU overhead) • Linear SVM • Sentence Embeddings + Neural Networks.",
+    "stamp": "HITL MACHINE LEARNING",
+    "approvedLabel": "Approved",
+    "rejectedLabel": "Audited Out",
+    "liveOutputStamp": "LIVE ML OUTPUT"
   },
   "s12_recommendation": {
     "number": "12",
@@ -735,7 +747,8 @@
           "Customized alert dispatched to eligible candidates"
         ]
       }
-    ]
+    ],
+    "connectedStages": "5 Connected Stages"
   },
   "s16_scope": {
     "number": "16",
@@ -936,13 +949,17 @@
         "q": "08. What new lecture content or urgent announcements were posted?",
         "a": "Direct targeted alerts with zero noise or reliance on informal chat groups."
       }
-    ]
+    ],
+    "answerPrefix": "StudySync Answer: "
   },
   "s18_summary": {
     "number": "18",
     "title": "Short Summary",
     "arText": "StudySync هي منصة موحدة لإدارة ومتابعة الرحلة الأكاديمية للطالب، تجمع المواد والمحاضرات والحضور والدرجات والمواعيد والتنبيهات والفرص الخارجية، كما تستخدم نموذج تعلم آلي لربط المواد بالمسارات المهنية واقتراح المواد المناسبة، وتقدم أدوات ذكاء اصطناعي لتلخيص المحاضرات وإنشاء الأسئلة وخطط المذاكرة.",
-    "enText": "StudySync is a unified academic management and student-support platform that integrates course materials, attendance, grades, academic constraints, calendars, notifications, career-oriented subject recommendations, external opportunities, and AI-assisted learning tools."
+    "enText": "StudySync is a unified academic management and student-support platform that integrates course materials, attendance, grades, academic constraints, calendars, notifications, career-oriented subject recommendations, external opportunities, and AI-assisted learning tools.",
+    "arabicLabel": "العربية (Arabic)",
+    "specTitle": "Accredited Academic System Specification",
+    "accreditedBadge": "OFFICIALLY ACCREDITED"
   },
   "s19_pitch": {
     "number": "19",
@@ -1490,5 +1507,20 @@
     "studentBtn": "Enter Scholar Workspace",
     "guarantee": "Zero IT Friction • LTI 1.3 Compatible • Instant Student Provisioning",
     "note": "Officially reviewed for university departments, colleges, and higher education institutions."
+  },
+  "meta": {
+    "title": "StudySync | Comprehensive Smart Academic Platform",
+    "description": "Unified academic platform combining courses, attendance, calendar, early alerts, and AI-powered career guidance - StudySync Smart University System",
+    "keywords": [
+      "StudySync",
+      "Smart University System",
+      "Academic Journey Management",
+      "Dynamic QR Attendance",
+      "AI Career Guidance",
+      "Academic Management System",
+      "Smart University LMS",
+      "Student Support Platform"
+    ],
+    "ogDescription": "A platform that tells students what they can study, what fits their career track, what is due now, and whether they are at academic risk."
   }
 }

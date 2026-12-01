@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import Link from "next/link";
+import { LocalizedLink as Link } from "@/components/ui/navigation/LocalizedLink";
 import { useLanguage } from "@/context/LanguageContext";
 import { SketchUnderline, Highlight, ConstellationOrbit, AnnotationPointer } from "@/ui";
 import {

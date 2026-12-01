@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import Link from "next/link";
+import { LocalizedLink as Link } from "@/components/ui/navigation/LocalizedLink";
 import { useLanguage } from "@/context/LanguageContext";
 import { BookOpen, ShieldCheck, ArrowUp, Send, CheckCircle2, Lock, Award, FileText } from "lucide-react";
 import { ArchivalStamp, Tape } from "@/ui";

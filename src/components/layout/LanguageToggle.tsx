@@ -4,8 +4,7 @@ import { useLanguage } from "@/context/LanguageContext";
 import { cn } from "@/lib/utils";
 
 export function LanguageToggle({ className }: { className?: string }) {
-  const { language, toggleLanguage, dict } = useLanguage();
-  const isArabic = language === "ar";
+  const { toggleLanguage, dict } = useLanguage();
 
   return (
     <button
@@ -23,7 +22,7 @@ export function LanguageToggle({ className }: { className?: string }) {
       title={dict.nav.switchLang}
     >
       <span className="font-mono text-[11px] font-black tracking-wider uppercase text-[var(--accent-terracotta)]">
-        {isArabic ? "EN" : "عربي"}
+        {dict.nav.toggleLangShort}
       </span>
 
       {/* Tiny stamped cancellation lines (Compact on mobile) */}

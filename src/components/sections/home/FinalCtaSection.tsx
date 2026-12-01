@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import Link from "next/link";
+import { LocalizedLink as Link } from "@/components/ui/navigation/LocalizedLink";
 import { useLanguage } from "@/context/LanguageContext";
 import { ArchivalStamp, Tape, PaperClip, CornerPointer } from "@/ui";
 import { Building2, ArrowRight, ShieldCheck, Sparkles } from "lucide-react";

@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import Link from "next/link";
+import { LocalizedLink as Link } from "@/components/ui/navigation/LocalizedLink";
 import { Search, LogIn } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { ThemeToggle } from "./ThemeToggle";

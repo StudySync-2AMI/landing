@@ -9,13 +9,14 @@ import { useAuth } from "@/context/AuthContext";
 
 export function ScholarDeskTickets({ className = "" }: { className?: string }) {
   const pathname = usePathname();
-  const { dict } = useLanguage();
+  const basePath = pathname.replace(/^\/(ar|en)(?=\/|$)/, "") || "/";
+  const { dict, href } = useLanguage();
   const { user, isAuthenticated, signOut } = useAuth();
   const [isOpen, setIsOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
 
-  const isSignIn = pathname === "/signin";
-  const isSignUp = pathname === "/signup";
+  const isSignIn = basePath === "/signin";
+  const isSignUp = basePath === "/signup";
   const isAuthPage = isSignIn || isSignUp;
 
   useEffect(() => {
@@ -66,7 +67,7 @@ export function ScholarDeskTickets({ className = "" }: { className?: string }) {
               <span className="truncate block font-medium">{user.faculty}</span>
             </div>
             <div className="flex flex-col gap-1 pt-1 border-t border-dashed border-[var(--border-paper)]/30 dark:border-white/10">
-              <Link href="/privacy" onClick={() => setIsOpen(false)} className="flex items-center gap-1.5 px-2 py-1 rounded text-[10px] font-mono font-bold text-[var(--ink-primary)] dark:text-[#F3EFE6] hover:bg-[var(--surface-subtle)] dark:hover:bg-white/5 transition-colors">
+              <Link href={href("/privacy")} onClick={() => setIsOpen(false)} className="flex items-center gap-1.5 px-2 py-1 rounded text-[10px] font-mono font-bold text-[var(--ink-primary)] dark:text-[#F3EFE6] hover:bg-[var(--surface-subtle)] dark:hover:bg-white/5 transition-colors">
                 <ShieldCheck className="w-3.5 h-3.5 text-[var(--accent-terracotta)]" /><span>{dict.nav.myDossier}</span>
               </Link>
               <button type="button" onClick={() => { signOut(); setIsOpen(false); }} className="flex items-center gap-1.5 px-2 py-1 rounded text-[10px] font-mono font-bold text-[#B84224] dark:text-[#FF8A65] hover:bg-[#B84224]/10 dark:hover:bg-white/5 transition-colors cursor-pointer text-start w-full">
@@ -86,7 +87,7 @@ export function ScholarDeskTickets({ className = "" }: { className?: string }) {
 
         {/* Top Half: Sign In (Oxford Navy Stationery Ink) */}
         <Link
-          href="/signin"
+          href={href("/signin")}
           className={`group relative flex-1 flex items-center px-2.5 rounded-t-[4px] transition-all cursor-pointer ${
             isSignIn
               ? "bg-[#234575]/15 dark:bg-[#234575]/35 text-[#132A4B] dark:text-[#B4D2FF] font-black"
@@ -109,7 +110,7 @@ export function ScholarDeskTickets({ className = "" }: { className?: string }) {
 
         {/* Bottom Half: Register / Enroll (Terracotta Seal Ink) */}
         <Link
-          href="/signup"
+          href={href("/signup")}
           className={`group relative flex-1 flex items-center px-2.5 rounded-b-[4px] transition-all cursor-pointer ${
             isSignUp
               ? "bg-[#B93815]/15 dark:bg-[#B93815]/35 text-[#822409] dark:text-[#FFB59E] font-black"

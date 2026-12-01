@@ -2,23 +2,13 @@
 
 import React, { useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
-import { SectionHeader } from "@/ui/SectionHeader";
-import { NotebookCard } from "@/ui/NotebookCard";
-import { StampBadge } from "@/ui/StampBadge";
-import {
-  BrainCircuit,
-  Cpu,
-  CheckCircle2,
-  XCircle,
-  Sparkles,
-  Layers,
-} from "lucide-react";
+import { ArchivalStamp, Tape, PaperClip } from "@/ui";
+import { BrainCircuit, CheckCircle2, XCircle, Sparkles, Layers } from "lucide-react";
 
 export function AiTrackSection() {
-  const { dict, language } = useLanguage();
+  const { dict } = useLanguage();
   const s = dict.s11_ai_track;
 
-  // Interactive HITL Approval state
   const [approvals, setApprovals] = useState<Record<string, boolean>>({
     "Mobile Development": true,
     "Software Engineering": true,
@@ -34,70 +24,87 @@ export function AiTrackSection() {
   };
 
   return (
-    <section id="intelligence" className="py-12 scroll-mt-24">
-      <SectionHeader number={s.number} title={s.title} subtitle={s.subtitle} />
+    <section id="intelligence" className="space-y-8 scroll-mt-24 select-none">
+      <div className="flex flex-wrap items-baseline justify-between gap-4">
+        <div>
+          <h2 className="font-serif text-3xl sm:text-4xl font-black text-[var(--ink-primary)]">
+            {s.title}
+          </h2>
+          <p className="font-mono text-xs sm:text-sm text-[var(--ink-secondary)] mt-1.5 max-w-2xl">
+            {s.subtitle}
+          </p>
+        </div>
+        <ArchivalStamp variant="oxford">{s.stamp}</ArchivalStamp>
+      </div>
 
-      <NotebookCard variant="plain" className="p-5 mb-8 border-s-4 border-s-purple-500">
-        <p className="text-sm md:text-base leading-relaxed text-[var(--ink-secondary)]">
+      <div className="relative p-5 rounded-xl border-2 border-[var(--border-paper)] bg-[var(--surface-subtle)] shadow-[3px_3px_0px_var(--shadow-anchor)]">
+        <div className="absolute -top-3.5 start-6 pointer-events-none">
+          <Tape color="yellow" rotation="slight-left" className="w-20 h-5" />
+        </div>
+        <p className="font-sans text-xs sm:text-sm md:text-base leading-relaxed text-[var(--ink-secondary)]">
           {s.intro}
         </p>
-        <div className="mt-3 font-mono text-xs font-bold text-purple-700 dark:text-purple-300">
+        <div className="mt-2.5 font-mono text-xs font-bold text-[var(--accent-oxford)]">
           {s.modelType}
         </div>
-      </NotebookCard>
+      </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        {/* Left Side: Features & HITL Explanation */}
         <div className="lg:col-span-6 space-y-6">
-          <NotebookCard variant="ruled" className="p-6">
-            <h4 className="text-sm font-bold text-[var(--ink-primary)] mb-3 flex items-center gap-2">
-              <Layers className="w-4 h-4 text-amber-500" />
+          <div className="relative p-5 sm:p-6 rounded-xl border-2 border-[var(--border-paper)] bg-[var(--surface-card)] shadow-[4px_4px_0px_var(--shadow-anchor)]">
+            <div className="absolute -top-3 end-6 pointer-events-none">
+              <PaperClip color="silver" size="sm" />
+            </div>
+            <h3 className="font-serif text-sm sm:text-base font-bold text-[var(--ink-primary)] mb-3 flex items-center gap-2">
+              <Layers className="w-4 h-4 text-[var(--accent-amber)]" />
               <span>{s.featuresTitle}</span>
-            </h4>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-medium text-[var(--ink-secondary)]">
+            </h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
               {s.features.map((feat, idx) => (
                 <div
                   key={idx}
-                  className="p-2.5 rounded-lg bg-[var(--paper-bg)] border border-[var(--paper-card-border)] flex items-center gap-2"
+                  className="p-2.5 rounded-lg border border-[var(--border-paper)]/30 bg-[var(--surface-subtle)] flex items-center gap-2 text-xs font-mono font-semibold text-[var(--ink-secondary)]"
                 >
-                  <span className="w-1.5 h-1.5 rounded-full bg-purple-500 shrink-0" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-[var(--accent-oxford)] shrink-0" />
                   <span>{feat}</span>
                 </div>
               ))}
             </div>
-          </NotebookCard>
+          </div>
 
-          <NotebookCard variant="plain" className="p-6 border-s-4 border-s-emerald-500">
-            <h4 className="text-sm font-bold text-[var(--ink-primary)] mb-2 flex items-center gap-2">
-              <BrainCircuit className="w-4 h-4 text-emerald-500" />
+          <div className="relative p-5 sm:p-6 rounded-xl border-2 border-[var(--border-paper)] bg-[var(--surface-card)] shadow-[4px_4px_0px_var(--shadow-anchor)]">
+            <h3 className="font-serif text-sm sm:text-base font-bold text-[var(--ink-primary)] mb-2 flex items-center gap-2">
+              <BrainCircuit className="w-4 h-4 text-[var(--accent-sage)]" />
               <span>{s.hitlTitle}</span>
-            </h4>
-            <p className="text-xs md:text-sm text-[var(--ink-secondary)] leading-relaxed">
+            </h3>
+            <p className="font-sans text-xs sm:text-sm text-[var(--ink-secondary)] leading-relaxed">
               {s.hitlDesc}
             </p>
-            <div className="mt-4 pt-3 border-t border-[var(--paper-card-border)] text-xs text-[var(--ink-muted)]">
+            <div className="mt-4 pt-3 border-t-2 border-dashed border-[var(--border-paper)]/25 font-mono text-[11px] text-[var(--ink-muted)]">
               {s.algorithms}
             </div>
-          </NotebookCard>
+          </div>
         </div>
 
-        {/* Right Side: Interactive HITL Admin Review Simulation */}
         <div className="lg:col-span-6">
-          <NotebookCard variant="grid" className="p-6">
-            <div className="flex items-center justify-between mb-4">
-              <span className="font-extrabold text-sm text-[var(--ink-primary)] flex items-center gap-2">
-                <Sparkles className="w-4 h-4 text-amber-500" />
-                {s.demoTitle}
-              </span>
-              <StampBadge variant="official">Live ML Output</StampBadge>
+          <div className="relative p-6 sm:p-7 rounded-2xl border-2 border-[var(--border-paper)] bg-[var(--surface-card)] shadow-[6px_6px_0px_var(--shadow-anchor)]">
+            <div className="absolute -top-3.5 end-8 pointer-events-none">
+              <Tape color="peach" rotation="slight-right" className="w-24 h-6" />
             </div>
 
-            <div className="p-3 mb-5 rounded-lg bg-indigo-500/10 border border-indigo-500/20 font-mono text-xs font-bold text-indigo-700 dark:text-indigo-300">
+            <div className="flex items-center justify-between gap-2 mb-4 pt-1">
+              <h3 className="font-serif text-sm sm:text-base font-bold text-[var(--ink-primary)] flex items-center gap-2">
+                <Sparkles className="w-4 h-4 text-[var(--accent-amber)]" />
+                <span>{s.demoTitle}</span>
+              </h3>
+              <ArchivalStamp variant="sage">{s.liveOutputStamp}</ArchivalStamp>
+            </div>
+
+            <div className="p-3 mb-4 rounded-lg border-2 border-[var(--border-paper)] bg-[var(--surface-subtle)] font-mono text-xs font-black text-[var(--accent-oxford)]">
               {s.demoCourse}
             </div>
 
-            {/* Simulated Tracks List */}
-            <div className="space-y-3">
+            <div className="space-y-2.5">
               {s.tracks.map((tr) => {
                 const isApproved = approvals[tr.name] ?? (tr.status === "approved");
                 const isStrong = parseInt(tr.confidence) >= 70;
@@ -106,47 +113,48 @@ export function AiTrackSection() {
                 return (
                   <div
                     key={tr.name}
-                    className="p-3.5 rounded-xl border border-[var(--paper-card-border)] bg-[var(--paper-bg)]/80 flex items-center justify-between gap-3"
+                    className="p-3 sm:p-3.5 rounded-xl border-2 border-[var(--border-paper)] bg-[var(--surface-subtle)] flex items-center justify-between gap-3 shadow-[2px_2px_0px_var(--shadow-anchor)]"
                   >
                     <div>
-                      <div className="font-bold text-sm text-[var(--ink-primary)]">
+                      <div className="font-serif text-sm font-bold text-[var(--ink-primary)]">
                         {tr.name}
                       </div>
                       <div className="flex items-center gap-2 mt-1">
                         <span
-                          className={`font-mono text-xs font-bold ${
+                          className={`font-mono text-xs font-black ${
                             isStrong
-                              ? "text-emerald-600 dark:text-emerald-400"
+                              ? "text-[var(--accent-sage)]"
                               : isPossible
-                              ? "text-amber-600 dark:text-amber-400"
-                              : "text-slate-500"
+                              ? "text-[var(--accent-amber)]"
+                              : "text-[var(--ink-muted)]"
                           }`}
                         >
                           {tr.confidence}
                         </span>
-                        <span className="text-[10px] text-[var(--ink-muted)]">
+                        <span className="font-mono text-[10px] text-[var(--ink-muted)]">
                           {isStrong ? "Strong" : isPossible ? "Possible" : "Weak"}
                         </span>
                       </div>
                     </div>
 
                     <button
+                      type="button"
                       onClick={() => toggleApproval(tr.name)}
-                      className={`px-3 py-1.5 rounded-lg text-xs font-bold font-mono transition-all flex items-center gap-1.5 ${
+                      className={`px-3 py-1.5 rounded-lg text-xs font-mono font-bold border-2 border-[var(--border-paper)] shadow-[1.5px_1.5px_0px_var(--shadow-anchor)] hover:-translate-y-0.5 active:translate-y-0.5 transition-all flex items-center gap-1.5 cursor-pointer ${
                         isApproved
-                          ? "bg-emerald-500 text-white shadow-xs"
-                          : "bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-300"
+                          ? "bg-[#D1E8D1] dark:bg-[#265935]/40 text-[#1E3A24] dark:text-[#A7E8C4]"
+                          : "bg-[var(--surface-card)] text-[var(--ink-muted)] hover:bg-[var(--surface-subtle)]"
                       }`}
                     >
                       {isApproved ? (
                         <>
                           <CheckCircle2 className="w-3.5 h-3.5" />
-                          <span>{language === "ar" ? "معتمد" : "Approved"}</span>
+                          <span>{s.approvedLabel}</span>
                         </>
                       ) : (
                         <>
                           <XCircle className="w-3.5 h-3.5" />
-                          <span>{language === "ar" ? "مستبعد" : "Rejected"}</span>
+                          <span>{s.rejectedLabel}</span>
                         </>
                       )}
                     </button>
@@ -155,20 +163,19 @@ export function AiTrackSection() {
               })}
             </div>
 
-            {/* Confidence Legend */}
-            <div className="mt-5 pt-4 border-t border-[var(--paper-card-border)] flex flex-wrap gap-3 text-[10px] text-[var(--ink-muted)]">
+            <div className="mt-5 pt-4 border-t-2 border-dashed border-[var(--border-paper)]/25 flex flex-wrap gap-3 text-[10px] font-mono text-[var(--ink-muted)]">
               {s.legend.map((lg, idx) => (
                 <div key={idx} className="flex items-center gap-1.5">
                   <span
-                    className={`w-2 h-2 rounded-full ${
-                      idx === 0 ? "bg-emerald-500" : idx === 1 ? "bg-amber-500" : "bg-slate-400"
+                    className={`w-2 h-2 rounded-full border border-[var(--border-paper)]/50 ${
+                      idx === 0 ? "bg-[var(--accent-sage)]" : idx === 1 ? "bg-[var(--accent-amber)]" : "bg-[var(--ink-muted)]"
                     }`}
                   />
                   <span>{lg.label}: {lg.range}</span>
                 </div>
               ))}
             </div>
-          </NotebookCard>
+          </div>
         </div>
       </div>
     </section>

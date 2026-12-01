@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import Link from "next/link";
+import { LocalizedLink as Link } from "@/components/ui/navigation/LocalizedLink";
 import { useRouter } from "next/navigation";
 import { Mail, Lock, Building, CheckCircle2, Eye, EyeOff, Info } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
@@ -11,7 +11,7 @@ import { ActiveScholarCard } from "./ActiveScholarCard";
 
 export function SignInSection() {
   const router = useRouter();
-  const { dict } = useLanguage();
+  const { dict, href } = useLanguage();
   const { isAuthenticated, signIn } = useAuth();
 
   const [email, setEmail] = useState("");
@@ -35,7 +35,7 @@ export function SignInSection() {
       setIsSubmitting(false);
       setSuccessMsg(dict.auth.toastSignInSuccess);
       setTimeout(() => {
-        router.push("/");
+        router.push(href("/"));
       }, 900);
     }, 700);
   };
@@ -44,7 +44,7 @@ export function SignInSection() {
     signIn();
     setSuccessMsg(dict.auth.toastSignInSuccess);
     setTimeout(() => {
-      router.push("/");
+      router.push(href("/"));
     }, 900);
   };
 

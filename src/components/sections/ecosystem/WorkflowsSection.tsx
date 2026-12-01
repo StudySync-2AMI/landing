@@ -43,7 +43,7 @@ export function WorkflowsSection() {
             </h3>
           </div>
           <StampBadge variant="approved">
-            5 {language === "ar" ? "مراحل مترابطة" : "Connected Stages"}
+            {s.connectedStages}
           </StampBadge>
         </div>
 

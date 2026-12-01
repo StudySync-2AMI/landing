@@ -8,7 +8,8 @@ import { cn } from "@/lib/utils";
 
 export function NotebookTabsNav() {
   const pathname = usePathname();
-  const { dict } = useLanguage();
+  const basePath = pathname.replace(/^\/(ar|en)(?=\/|$)/, "") || "/";
+  const { dict, href } = useLanguage();
   const navTabs = dict.nav.tabs;
 
   const tabs = [
@@ -59,11 +60,11 @@ export function NotebookTabsNav() {
   return (
     <div className="w-full flex items-center gap-2 overflow-x-auto pb-1 mb-2 select-none no-print">
       {tabs.map((tab) => {
-        const isActive = pathname === tab.href;
+        const isActive = basePath === tab.href;
         return (
           <Link
             key={tab.href}
-            href={tab.href}
+            href={href(tab.href)}
             className={cn(
               "relative px-4 py-2.5 rounded-t-xl font-bold text-xs transition-all whitespace-nowrap flex items-center gap-2 border-2",
               isActive

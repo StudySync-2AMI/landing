@@ -63,7 +63,7 @@ export function ValuePropositionSection() {
                   }`}
                 >
                   <span className="font-bold text-amber-600 dark:text-amber-400 me-1">
-                    {language === "ar" ? "إجابة StudySync: " : "StudySync Answer: "}
+                    {s.answerPrefix}
                   </span>
                   {item.a}
                 </div>

@@ -44,7 +44,7 @@ export function CalendarNextSection() {
             </p>
           </div>
           <StampBadge variant="approved">
-            {language === "ar" ? "تحديث حي مباشر" : "Live Auto-Update"}
+            {s.liveBadge}
           </StampBadge>
         </div>
 

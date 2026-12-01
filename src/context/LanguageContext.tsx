@@ -1,10 +1,11 @@
 "use client";
 
-import React, { createContext, useContext, useState, useEffect } from "react";
-import arTranslations from "@/locales/ar.json";
-import enTranslations from "@/locales/en.json";
+import React, { createContext, useContext, useEffect } from "react";
+import { usePathname, useRouter } from "next/navigation";
+import type { LocaleDict } from "@/lib/i18n";
+import { SiteLang, localizedPath } from "@/lib/siteConfig";
 
-export type Language = "ar" | "en";
+export type Language = SiteLang;
 export type Direction = "rtl" | "ltr";
 
 interface LanguageContextType {
@@ -12,47 +13,48 @@ interface LanguageContextType {
   direction: Direction;
   setLanguage: (lang: Language) => void;
   toggleLanguage: () => void;
+  href: (path: string) => string;
   t: (path: string, fallback?: string) => any;
-  dict: typeof arTranslations;
+  dict: LocaleDict;
 }
-
-const translations = {
-  ar: arTranslations,
-  en: enTranslations,
-};
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
-export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [language, setLanguageState] = useState<Language>("ar");
+export function LanguageProvider({
+  children,
+  initialLang,
+  initialDict,
+}: {
+  children: React.ReactNode;
+  initialLang: Language;
+  initialDict: LocaleDict;
+}) {
+  const router = useRouter();
+  const pathname = usePathname();
+  const language = initialLang;
+  const direction: Direction = language === "ar" ? "rtl" : "ltr";
 
   useEffect(() => {
-    // Check saved preference or fallback to Arabic default
-    const saved = localStorage.getItem("studysync-lang") as Language;
-    if (saved && (saved === "ar" || saved === "en")) {
-      setLanguageState(saved);
-    }
-  }, []);
-
-  useEffect(() => {
-    const dir: Direction = language === "ar" ? "rtl" : "ltr";
     document.documentElement.lang = language;
-    document.documentElement.dir = dir;
+    document.documentElement.dir = direction;
     localStorage.setItem("studysync-lang", language);
-  }, [language]);
+  }, [language, direction]);
 
-  const setLanguage = (lang: Language) => {
-    setLanguageState(lang);
+  const setLanguage = (nextLang: Language) => {
+    if (nextLang === language) return;
+    const stripped = pathname.replace(/^\/(ar|en)(?=\/|$)/, "") || "/";
+    router.push(localizedPath(nextLang, stripped));
   };
 
   const toggleLanguage = () => {
-    setLanguageState((prev) => (prev === "ar" ? "en" : "ar"));
+    setLanguage(language === "ar" ? "en" : "ar");
   };
 
-  // Helper to query nested keys like "hero.stats.roles.label"
+  const href = (path: string) => localizedPath(language, path);
+
   const t = (path: string, fallback: string = ""): any => {
     const keys = path.split(".");
-    let current: any = translations[language];
+    let current: any = initialDict;
     for (const key of keys) {
       if (current && typeof current === "object" && key in current) {
         current = current[key];
@@ -63,17 +65,16 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     return current;
   };
 
-  const dict = translations[language];
-
   return (
     <LanguageContext.Provider
       value={{
         language,
-        direction: language === "ar" ? "rtl" : "ltr",
+        direction,
         setLanguage,
         toggleLanguage,
+        href,
         t,
-        dict,
+        dict: initialDict,
       }}
     >
       {children}

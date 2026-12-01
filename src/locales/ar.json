@@ -66,7 +66,8 @@
         "title": "الاستفسارات",
         "code": "٠٦"
       }
-    }
+    },
+    "toggleLangShort": "EN"
   },
   "hero": {
     "greeting": "أهلاً بك في منصة",
@@ -352,7 +353,10 @@
     "prereqDesc": "يمنع النظام تسجيل أي مادة متقدمة قبل اجتياز متطلباتها السابقة، مع عرض رسالة توضيحية صريحة (مثال: لا يمكنك تسجيل مادة Algorithms لأنك لم تجتز مادة Data Structures). كما يدعم المواد المتزامنة (مثل Physics 1 مع Physics Lab 1).",
     "graphTitle": "مخطط العلاقات بين المواد (Course Dependency Graph)",
     "graphDesc": "يمنح الطالب رؤية بصرية واضحة للمواد المكتملة، والمواد المتاحة للتسجيل، والمواد المغلقة ومسار الوصول إليها.",
-    "graphNote": "* المادتان بالأخضر مكتملتان، والمادة بالأزرق مؤهلة ومفتوحة للتسجيل فورًا."
+    "graphNote": "* المادتان بالأخضر مكتملتان، والمادة بالأزرق مؤهلة ومفتوحة للتسجيل فورًا.",
+    "statusPassed": "مكتملة بنجاح",
+    "statusUnlocked": "مؤهلة ومفتوحة للتسجيل",
+    "statusLocked": "مغلقة (تتطلب Algorithms)"
   },
   "s5_attendance": {
     "number": "05",
@@ -390,7 +394,8 @@
       "absenceCount": "محاضرة واحدة فقط (تحذير)",
       "seconds": "ثوانٍ",
       "threshold": "حد الحرمان"
-    }
+    },
+    "stamp": "بروتوكول منع الانتحال"
   },
   "s6_grades": {
     "number": "06",
@@ -454,7 +459,8 @@
         "title": "خصوصية مطلقة ومحمية",
         "desc": "المساحة الشخصية مرئية للطالب وحده؛ لا يملك الأساتذة أو المعيدون أو الزملاء أي وصول إليها."
       }
-    ]
+    ],
+    "encryptedBadge": "مشفر وخاص 100%"
   },
   "s8_calendar": {
     "number": "08",
@@ -493,7 +499,8 @@
         "score": "76/100",
         "status": "success"
       }
-    ]
+    ],
+    "liveBadge": "تحديث حي مباشر"
   },
   "s9_timetable": {
     "number": "09",
@@ -547,7 +554,8 @@
         "title": "إشعارات الدرجات والنتائج",
         "desc": "إشعار فوري عند نشر درجة كويز أو امتحان أو رصد تقييم جديد في السجل."
       }
-    ]
+    ],
+    "enforcedBadge": "قاعدة إلزامية"
   },
   "s11_ai_track": {
     "number": "11",
@@ -607,7 +615,11 @@
         "range": "نسبة ثقة < 50%"
       }
     ],
-    "algorithms": "النماذج المقترحة: TF-IDF + One-vs-Rest Logistic Regression (خط أساس سريع ودقيق ولا يتطلب GPU) • Linear SVM • Sentence Embeddings + Neural Networks."
+    "algorithms": "النماذج المقترحة: TF-IDF + One-vs-Rest Logistic Regression (خط أساس سريع ودقيق ولا يتطلب GPU) • Linear SVM • Sentence Embeddings + Neural Networks.",
+    "stamp": "إشراف بشري للذكاء الاصطناعي",
+    "approvedLabel": "معتمد",
+    "rejectedLabel": "مستبعد",
+    "liveOutputStamp": "مخرجات النموذج المباشرة"
   },
   "s12_recommendation": {
     "number": "12",
@@ -735,7 +747,8 @@
           "إرسال إشعار موجه ومخصص للطلاب المؤهلين"
         ]
       }
-    ]
+    ],
+    "connectedStages": "5 مراحل مترابطة"
   },
   "s16_scope": {
     "number": "16",
@@ -936,13 +949,17 @@
         "q": "08. ما هو المحتوى والإعلانات الجديدة التي نشرها أستاذ المادة؟",
         "a": "إشعارات موجهة فورية بدون تشتت في قنوات التواصل غير الرسمية."
       }
-    ]
+    ],
+    "answerPrefix": "إجابة StudySync: "
   },
   "s18_summary": {
     "number": "18",
     "title": "الوصف الموجز للمشروع (Short Summary)",
     "arText": "StudySync هي منصة موحدة لإدارة ومتابعة الرحلة الأكاديمية للطالب، تجمع المواد والمحاضرات والحضور والدرجات والمواعيد والتنبيهات والفرص الخارجية، كما تستخدم نموذج تعلم آلي لربط المواد بالمسارات المهنية واقتراح المواد المناسبة، وتقدم أدوات ذكاء اصطناعي لتلخيص المحاضرات وإنشاء الأسئلة وخطط المذاكرة.",
-    "enText": "StudySync is a unified academic management and student-support platform that integrates course materials, attendance, grades, academic constraints, calendars, notifications, career-oriented subject recommendations, external opportunities, and AI-assisted learning tools."
+    "enText": "StudySync is a unified academic management and student-support platform that integrates course materials, attendance, grades, academic constraints, calendars, notifications, career-oriented subject recommendations, external opportunities, and AI-assisted learning tools.",
+    "arabicLabel": "العربية (Arabic)",
+    "specTitle": "وثيقة المواصفات الأكاديمية المعتمدة",
+    "accreditedBadge": "معتمد رسمياً"
   },
   "s19_pitch": {
     "number": "19",
@@ -1490,5 +1507,20 @@
     "studentBtn": "الدخول إلى مساحة الطالب",
     "guarantee": "بدون تعقيد تقني • متوافق مع معايير LTI 1.3 • تفعيل فوري لكشوف الطلاب",
     "note": "معتمد ومراجع رسمياً للكليات والأقسام ومؤسسات التعليم العالي."
+  },
+  "meta": {
+    "title": "StudySync | نظام أكاديمي ذكي متكامل لإدارة الرحلة الجامعية",
+    "description": "منصة أكاديمية موحدة تجمع المواد، الحضور، التقويم، التنبيهات المبكرة، وتوجيه المسار المهني المدعوم بالذكاء الاصطناعي - StudySync Smart University System",
+    "keywords": [
+      "StudySync",
+      "نظام جامعي ذكي",
+      "إدارة الرحلة الجامعية",
+      "حضور بـ QR Code ديناميكي",
+      "توجيه المسار المهني بالذكاء الاصطناعي",
+      "Academic Management System",
+      "Smart University LMS",
+      "Student Support Platform"
+    ],
+    "ogDescription": "منصة تخبر الطالب بما يستطيع دراسته، وما الأنسب لمساره المهني، وما المطلوب منه حاليًا، وما إذا كان معرضًا لمشكلة أكاديمية."
   }
 }

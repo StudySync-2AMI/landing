@@ -33,7 +33,7 @@ export function WorkspaceSection() {
                   </div>
                   {idx === 2 && (
                     <StampBadge variant="critical">
-                      {language === "ar" ? "مشفر وخاص 100%" : "Zero-Knowledge Vault"}
+                      {s.encryptedBadge}
                     </StampBadge>
                   )}
                 </div>

@@ -1,4 +1,6 @@
 import type { Metadata, Viewport } from "next";
+import arLocale from "@/locales/ar.json";
+import { SITE_URL } from "@/lib/siteConfig";
 import {
   Playfair_Display,
   Outfit,
@@ -8,7 +10,6 @@ import {
   IBM_Plex_Sans_Arabic,
 } from "next/font/google";
 import "./globals.css";
-import { Providers } from "@/components/layout/Providers";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -21,6 +22,7 @@ const amiri = Amiri({
   subsets: ["arabic", "latin"],
   variable: "--font-amiri",
   display: "swap",
+  preload: false,
 });
 
 const outfit = Outfit({
@@ -40,6 +42,7 @@ const caveat = Caveat({
   subsets: ["latin"],
   variable: "--font-caveat",
   display: "swap",
+  preload: false,
 });
 
 const arefRuqaa = Aref_Ruqaa({
@@ -47,30 +50,24 @@ const arefRuqaa = Aref_Ruqaa({
   subsets: ["arabic"],
   variable: "--font-aref-ruqaa",
   display: "swap",
+  preload: false,
 });
 
 export const metadata: Metadata = {
-  title: "StudySync | نظام أكاديمي ذكي متكامل لإدارة الرحلة الجامعية",
-  description:
-    "منصة أكاديمية موحدة تجمع المواد، الحضور، التقويم، التنبيهات المبكرة، وتوجيه المسار المهني المدعوم بالذكاء الاصطناعي - StudySync Smart University System",
-  keywords: [
-    "StudySync",
-    "نظام جامعي ذكي",
-    "إدارة الرحلة الجامعية",
-    "حضور بـ QR Code ديناميكي",
-    "توجيه المسار المهني بالذكاء الاصطناعي",
-    "Academic Management System",
-    "Smart University LMS",
-    "Student Support Platform",
-  ],
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: arLocale.meta.title,
+    template: "%s | StudySync",
+  },
+  description: arLocale.meta.description,
+  keywords: arLocale.meta.keywords,
   authors: [{ name: "StudySync Team" }],
   creator: "StudySync",
   publisher: "StudySync",
   openGraph: {
-    title: "StudySync | نظام أكاديمي ذكي متكامل لإدارة الرحلة الجامعية",
-    description:
-      "منصة تخبر الطالب بما يستطيع دراسته، وما الأنسب لمساره المهني، وما المطلوب منه حاليًا، وما إذا كان معرضًا لمشكلة أكاديمية.",
-    url: "https://studysync.edu",
+    title: arLocale.meta.title,
+    description: arLocale.meta.ogDescription,
+    url: SITE_URL,
     siteName: "StudySync Academic Platform",
     locale: "ar_EG",
     alternateLocale: ["en_US"],
@@ -101,6 +98,17 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: "StudySync",
+  applicationCategory: "EducationalApplication",
+  operatingSystem: "Web",
+  url: SITE_URL,
+  description: arLocale.meta.description,
+  inLanguage: ["ar", "en"],
+};
+
 export default function RootLayout({
   children,
 }: {
@@ -114,7 +122,11 @@ export default function RootLayout({
       className={`${playfair.variable} ${amiri.variable} ${outfit.variable} ${ibmPlexArabic.variable} ${caveat.variable} ${arefRuqaa.variable}`}
     >
       <body className="min-h-screen bg-[var(--bg-paper)] text-[var(--ink-primary)] font-sans antialiased selection:bg-amber-300/40 selection:text-amber-950 paper-grain-overlay">
-        <Providers>{children}</Providers>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        {children}
       </body>
     </html>
   );
