@@ -98,10 +98,10 @@ export function Header() {
 
               {/* Archival Registrar Postmark Language Toggle */}
               <LanguageToggle />
-            </div>
 
-            {/* Desktop Two-Ticket Scholar Access Docket (Sign In & Sign Up) */}
-            <ScholarDeskTickets className="hidden sm:flex" />
+              {/* Try Now (Scroll to Web & Mobile Access) */}
+              <ScholarDeskTickets className="hidden sm:flex" />
+            </div>
           </div>
         </div>
       </header>

@@ -2,26 +2,17 @@
 
 import dynamic from "next/dynamic";
 
-const InteractiveDeskSection = dynamic(() =>
-  import("@/components/sections/home/InteractiveDeskSection").then((m) => m.InteractiveDeskSection)
-);
 const StoryProblemSection = dynamic(() =>
   import("@/components/sections/home/StoryProblemSection").then((m) => m.StoryProblemSection)
 );
-const InteractiveDrawerSection = dynamic(() =>
-  import("@/components/sections/home/InteractiveDrawerSection").then((m) => m.InteractiveDrawerSection)
+const PlatformShowcaseSection = dynamic(() =>
+  import("@/components/sections/home/PlatformShowcaseSection").then((m) => m.PlatformShowcaseSection)
 );
-const AttendanceSection = dynamic(() =>
-  import("@/components/sections/attendance-safety/AttendanceSection").then((m) => m.AttendanceSection)
-);
-const RiskMatrixSection = dynamic(() =>
-  import("@/components/sections/attendance-safety/RiskMatrixSection").then((m) => m.RiskMatrixSection)
+const AcademicSafetySection = dynamic(() =>
+  import("@/components/sections/home/AcademicSafetySection").then((m) => m.AcademicSafetySection)
 );
 const RolesSection = dynamic(() =>
   import("@/components/sections/home/RolesSection").then((m) => m.RolesSection)
-);
-const AcademicHeatmapSection = dynamic(() =>
-  import("@/components/sections/home/AcademicHeatmapSection").then((m) => m.AcademicHeatmapSection)
 );
 const AiTrackSection = dynamic(() =>
   import("@/components/sections/intelligence/AiTrackSection").then((m) => m.AiTrackSection)
@@ -42,13 +33,10 @@ const FinalCtaSection = dynamic(() =>
 export function HomeBelowFold() {
   return (
     <>
-      <InteractiveDeskSection />
       <StoryProblemSection />
-      <InteractiveDrawerSection />
-      <AttendanceSection />
-      <RiskMatrixSection />
+      <PlatformShowcaseSection />
+      <AcademicSafetySection />
       <RolesSection />
-      <AcademicHeatmapSection />
       <AiTrackSection />
       <ObjectivesSection />
       <TestimonialsSection />
@@ -57,4 +45,3 @@ export function HomeBelowFold() {
     </>
   );
 }
-

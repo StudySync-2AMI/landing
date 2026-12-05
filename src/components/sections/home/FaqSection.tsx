@@ -30,10 +30,7 @@ export function FaqSection() {
       </div>
 
       <div className="relative rounded-2xl border-2 border-[var(--border-paper)] bg-[var(--surface-card)] p-5 sm:p-8 shadow-[6px_6px_0px_var(--shadow-anchor)] space-y-4">
-        {/* Subtle decorative tape on top corner */}
-        <div className="absolute -top-3.5 end-10 pointer-events-none">
-          <Tape color="yellow" rotation="slight-right" className="w-24 h-6" />
-        </div>
+        <Tape color="yellow" rotation="slight-right" position="top-right" className="w-24 h-5" />
 
         {faq.items.map((item, idx) => {
           const isOpen = openId === item.id;

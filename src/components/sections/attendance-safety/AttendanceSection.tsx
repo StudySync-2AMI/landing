@@ -93,12 +93,8 @@ export function AttendanceSection() {
 
         <div className="lg:col-span-5">
           <div className="relative p-6 sm:p-7 rounded-2xl border-2 border-[var(--border-paper)] bg-[var(--surface-card)] shadow-[6px_6px_0px_var(--shadow-anchor)]">
-            <div className="absolute -top-3.5 start-8 pointer-events-none">
-              <Tape color="peach" rotation="slight-left" className="w-24 h-6" />
-            </div>
-            <div className="absolute -top-3 end-6 pointer-events-none">
-              <PaperClip color="brass" size="sm" />
-            </div>
+            <Tape color="peach" rotation="slight-left" position="top-left" className="w-24 h-5" />
+            <PaperClip color="brass" size="sm" className="end-6 -top-3.5" />
 
             <div className="flex items-center justify-between gap-2 mb-5 pt-1">
               <span className="font-mono text-xs font-bold text-[var(--ink-muted)] flex items-center gap-1.5">

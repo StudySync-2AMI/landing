@@ -16,8 +16,6 @@ export function TestimonialsSection() {
     registrar: Building2,
   };
 
-  const rotations = ["-rotate-1", "rotate-1", "-rotate-0.5", "rotate-0.5"];
-
   return (
     <section className="space-y-8 scroll-mt-24">
       <div className="flex flex-wrap items-center justify-between gap-4">
@@ -35,25 +33,18 @@ export function TestimonialsSection() {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 pt-2">
         {t.items.map((item, idx) => {
           const IconComponent = roleIcons[item.id] || Award;
-          const rotationClass = rotations[idx % rotations.length];
 
           return (
             <div
               key={item.id}
-              className={`relative p-6 sm:p-7 rounded-xl border-2 border-[var(--border-paper)] bg-[var(--surface-card)] shadow-[4px_4px_0px_var(--shadow-anchor)] transition-all hover:-translate-y-1 hover:shadow-[6px_6px_0px_var(--shadow-anchor)] ${rotationClass}`}
+              className="relative p-6 sm:p-7 rounded-xl border-2 border-[var(--border-paper)] bg-[var(--surface-card)] shadow-[4px_4px_0px_var(--shadow-anchor)] transition-all hover:-translate-y-1 hover:shadow-[6px_6px_0px_var(--shadow-anchor)]"
             >
-              {/* Decorative Washi Tape pinning the endorsement */}
-              <div className="absolute -top-3.5 start-8 pointer-events-none">
-                <Tape
-                  color={idx === 0 ? "peach" : idx === 1 ? "yellow" : idx === 2 ? "mint" : "parchment"}
-                  className="w-20 h-5"
-                />
-              </div>
-
-              {/* Brass paperclip on corner */}
-              <div className="absolute -top-3 end-6 pointer-events-none">
-                <PaperClip color={idx % 2 === 0 ? "brass" : "silver"} size="sm" />
-              </div>
+              <Tape
+                color={idx === 0 ? "peach" : idx === 1 ? "yellow" : idx === 2 ? "mint" : "parchment"}
+                position="top-left"
+                className="w-20 h-5"
+              />
+              <PaperClip color={idx % 2 === 0 ? "brass" : "silver"} size="sm" className="end-6 -top-3.5" />
 
               {/* Quote icon & badge */}
               <div className="flex items-center justify-between gap-2 mb-4 pt-1">

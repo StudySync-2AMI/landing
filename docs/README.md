@@ -6,6 +6,7 @@ Welcome to the **StudySync Landing** documentation.
 
 - [Getting Started](./getting-started.md) — Local setup, environment variables, and scripts
 - [Architecture Overview](./architecture.md) — Next.js App Router `[lang]` structure and Server/Client split
+- [Design System (Academic Atelier)](./design-system.md) — Visual philosophy, color tokens, typography, paper textures, and UI primitives
 - [SEO & Localization Guide](./seo-and-i18n.md) — Bilingual routes, `hreflang`, sitemap, OG images, and adding copy
 
 ## For AI Coding Agents
@@ -17,4 +18,5 @@ Welcome to the **StudySync Landing** documentation.
   - [03-seo-and-performance.md](./agents/03-seo-and-performance.md)
   - [04-checklist-and-commands.md](./agents/04-checklist-and-commands.md)
   - [05-prompts.md](./agents/05-prompts.md)
+  - [06-design-system.md](./agents/06-design-system.md)
 

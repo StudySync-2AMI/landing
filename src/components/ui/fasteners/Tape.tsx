@@ -32,11 +32,11 @@ export function Tape({
   };
 
   const positions = {
-    "top-center": "-top-3 left-1/2 -translate-x-1/2",
-    "top-left": "-top-3 left-6",
-    "top-right": "-top-3 right-6",
-    "corner-left": "-top-2.5 -left-4 -rotate-45",
-    "corner-right": "-top-2.5 -right-4 rotate-45",
+    "top-center": "-top-3 start-1/2 -translate-x-1/2 rtl:translate-x-1/2",
+    "top-left": "-top-3 start-6",
+    "top-right": "-top-3 end-6",
+    "corner-left": "-top-2.5 -start-4 -rotate-45",
+    "corner-right": "-top-2.5 -end-4 rotate-45",
   };
 
   return (

@@ -1,5 +1,5 @@
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://studysync.edu";
-export const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "";
+export const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "http://localhost:5173";
 
 export const SUPPORTED_LANGS = ["ar", "en"] as const;
 export type SiteLang = (typeof SUPPORTED_LANGS)[number];

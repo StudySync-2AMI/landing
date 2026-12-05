@@ -9,9 +9,7 @@ type PageHeaderKey =
   | "attendanceSafety"
   | "ecosystem"
   | "intelligence"
-  | "privacy"
-  | "signIn"
-  | "signUp";
+  | "privacy";
 
 export function LocalizedPageHeader({ pageKey }: { pageKey: PageHeaderKey }) {
   const { dict } = useLanguage();

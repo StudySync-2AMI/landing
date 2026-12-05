@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { LocalizedLink as Link } from "@/components/ui/navigation/LocalizedLink";
 import { useLanguage } from "@/context/LanguageContext";
+import { APP_URL } from "@/lib/siteConfig";
 import { BookOpen, ShieldCheck, ArrowUp, Send, CheckCircle2, Lock, Award, FileText } from "lucide-react";
 import { ArchivalStamp, Tape } from "@/ui";
 
@@ -28,9 +29,7 @@ export function Footer() {
 
   return (
     <footer className="relative mt-24 border-t-2 border-[var(--border-paper)] bg-[var(--surface-card)] pt-14 pb-10 transition-colors">
-      <div className="absolute -top-3.5 start-12 pointer-events-none">
-        <Tape color="yellow" rotation="slight-left" className="w-28 h-6" />
-      </div>
+      <Tape color="yellow" rotation="slight-left" position="top-left" className="w-28 h-5" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         {/* Top Header: Atelier Brand & Registrar Dispatch Subscription */}
@@ -140,8 +139,16 @@ export function Footer() {
               {f.access}
             </h5>
             <ul className="space-y-2 font-medium text-[var(--ink-secondary)]">
-              <li><Link href="/signin" className="hover:text-[var(--accent-terracotta)] hover:underline">{l.signIn}</Link></li>
-              <li><Link href="/signup" className="hover:text-[var(--accent-terracotta)] hover:underline">{l.signUp}</Link></li>
+              <li>
+                <a
+                  href={APP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-bold text-[var(--accent-terracotta)] hover:underline"
+                >
+                  {l.tryApp}
+                </a>
+              </li>
               <li><Link href="#faq" className="hover:text-[var(--accent-terracotta)] hover:underline">{l.pilot}</Link></li>
               <li><Link href="/ecosystem" className="hover:text-[var(--accent-terracotta)] hover:underline">{l.whitepaper}</Link></li>
             </ul>

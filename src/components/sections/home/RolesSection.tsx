@@ -1,10 +1,9 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { ArchivalStamp } from "@/ui/ArchivalStamp";
 import { Tape } from "@/ui/Tape";
-import { PaperClip } from "@/ui/PaperClip";
 import {
   GraduationCap,
   BookMarked,
@@ -13,77 +12,86 @@ import {
   Check,
 } from "lucide-react";
 
+const ROLE_ICONS = [GraduationCap, BookMarked, Briefcase, ShieldCheck];
+const ROLE_ACCENTS = [
+  "text-[#1E3A5F] dark:text-[#7AA2C7]",
+  "text-[#265935] dark:text-[#7BB882]",
+  "text-[#A66A14] dark:text-[#E2A03F]",
+  "text-[#B84224] dark:text-[#E76F51]",
+];
+
 export function RolesSection() {
   const { dict } = useLanguage();
-  const [selectedRole, setSelectedRole] = useState(0);
-
   const roles = dict.s3_roles.roles;
-  const activeRole = roles[selectedRole] || roles[0];
-  const roleIcons = [GraduationCap, BookMarked, Briefcase, ShieldCheck];
-  const ActiveIcon = roleIcons[selectedRole] || GraduationCap;
 
   return (
     <section id="roles" className="space-y-8 scroll-mt-24">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <h2 className="font-serif text-3xl sm:text-4xl font-black text-[var(--ink-primary)]">
-          {dict.s3_roles.title}
-        </h2>
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h2 className="font-serif text-3xl sm:text-4xl font-black text-[var(--ink-primary)]">
+            {dict.s3_roles.title}
+          </h2>
+          <p className="font-sans text-sm sm:text-base text-[var(--ink-secondary)] mt-1.5 max-w-2xl">
+            {dict.s3_roles.subtitle}
+          </p>
+        </div>
         <ArchivalStamp variant="oxford">{dict.s3_roles.stamp}</ArchivalStamp>
       </div>
 
-      {/* Physical Folder Subject Tabs */}
-      <div className="flex flex-wrap gap-2.5">
-        {roles.map((role, idx) => (
-          <button
-            key={role.id}
-            onClick={() => setSelectedRole(idx)}
-            className={`scrapbook-btn text-xs sm:text-sm font-bold transition-all cursor-pointer px-4 py-2 ${
-              selectedRole === idx
-                ? "bg-[#F8D6C0] text-[var(--ink-primary)] border-[var(--border-paper)] shadow-[3px_3px_0px_var(--shadow-anchor)]"
-                : "bg-[var(--surface-card)] text-[var(--ink-secondary)] border-[var(--border-paper)] hover:text-[var(--ink-primary)]"
-            }`}
-          >
-            {role.name}
-          </button>
-        ))}
-      </div>
+      {/* 2x2 Stakeholder Cards Grid */}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {roles.map((role, idx) => {
+          const Icon = ROLE_ICONS[idx % ROLE_ICONS.length];
+          const iconColor = ROLE_ACCENTS[idx % ROLE_ACCENTS.length];
+          const highlights = role.permissions.slice(0, 4);
 
-      {/* Active Role Dossier Card */}
-      <div className="relative p-6 sm:p-10 rounded-xl border-2 border-[var(--border-paper)] bg-[var(--surface-card)] shadow-[5px_5px_0px_var(--shadow-anchor)] space-y-6">
-        <Tape color="yellow" rotation="slight-left" position="top-right" />
-        <PaperClip color="rose" className="start-10" />
-
-        <div className="flex flex-wrap items-center justify-between gap-4 pb-4 border-b-2 border-[var(--border-paper)]/20">
-          <div className="flex items-center gap-4">
-            <div className="w-14 h-14 rounded-xl bg-[var(--surface-subtle)] text-[var(--accent-oxford)] border-2 border-[var(--border-paper)] flex items-center justify-center font-bold shadow-xs">
-              <ActiveIcon className="w-7 h-7" />
-            </div>
-            <div>
-              <h3 className="font-serif text-2xl sm:text-3xl font-black text-[var(--ink-primary)]">
-                {activeRole.name}{" "}
-                <span className="text-base font-sans font-medium text-[var(--ink-muted)]">
-                  ({activeRole.enName})
-                </span>
-              </h3>
-              <p className="text-sm text-[var(--ink-secondary)] font-medium mt-1">
-                {activeRole.summary}
-              </p>
-            </div>
-          </div>
-          <ArchivalStamp variant="amber">{activeRole.badge}</ArchivalStamp>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-          {activeRole.permissions.map((perm, pIdx) => (
+          return (
             <div
-              key={pIdx}
-              className="p-3.5 rounded-lg bg-[var(--surface-subtle)] border border-[var(--border-paper)]/30 text-xs sm:text-sm text-[var(--ink-primary)] flex items-start gap-3"
+              key={role.id}
+              className="relative p-6 rounded-xl border-2 border-[var(--border-paper)] bg-[var(--surface-card)] shadow-[4px_4px_0px_var(--shadow-anchor)] dark:shadow-[4px_4px_0px_#0A0D12] flex flex-col justify-between gap-5"
             >
-              <Check className="w-4 h-4 text-[#3D5A40] dark:text-[#69A384] shrink-0 mt-0.5" />
-              <span className="leading-relaxed font-medium">{perm}</span>
+              {idx === 0 && <Tape color="yellow" rotation="slight-left" position="top-right" className="w-20 h-4" />}
+              {idx === 1 && <Tape color="mint" rotation="slight-right" position="top-right" className="w-20 h-4" />}
+
+              <div className="space-y-4">
+                <div className="flex items-start justify-between gap-3">
+                  <div className="flex items-center gap-3">
+                    <div
+                      className={`w-11 h-11 rounded-xl bg-[var(--surface-subtle)] border-2 border-[var(--border-paper)] flex items-center justify-center shrink-0 ${iconColor}`}
+                    >
+                      <Icon className="w-5 h-5" />
+                    </div>
+                    <div>
+                      <h3 className="font-serif text-xl font-black text-[var(--ink-primary)]">
+                        {role.name}
+                      </h3>
+                      <span className="font-mono text-[11px] text-[var(--ink-muted)]">
+                        {role.enName}
+                      </span>
+                    </div>
+                  </div>
+                  <ArchivalStamp variant="amber">{role.badge}</ArchivalStamp>
+                </div>
+
+                <p className="text-xs sm:text-sm text-[var(--ink-secondary)] font-medium leading-relaxed">
+                  {role.summary}
+                </p>
+
+                <ul className="space-y-2 pt-2 border-t border-dashed border-[var(--border-paper)]/25">
+                  {highlights.map((perm, pIdx) => (
+                    <li
+                      key={pIdx}
+                      className="flex items-start gap-2.5 text-xs sm:text-sm text-[var(--ink-primary)]"
+                    >
+                      <Check className="w-4 h-4 text-[#265935] dark:text-[#7BB882] shrink-0 mt-0.5" />
+                      <span className="leading-snug">{perm}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
-          ))}
-        </div>
+          );
+        })}
       </div>
     </section>
   );

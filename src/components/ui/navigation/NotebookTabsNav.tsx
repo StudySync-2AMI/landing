@@ -16,7 +16,7 @@ export function NotebookTabsNav() {
     {
       href: "/",
       label: navTabs.home,
-      activeBg: "bg-[#FAF0CB] text-[var(--ink-primary)] border-[var(--border-paper)]",
+      activeBg: "bg-[#FAF0CB] dark:bg-[#E5BE54]/20 text-[#28231D] dark:text-[#F9F7F1] border-[var(--border-paper)]",
       inactiveBg: "bg-[var(--surface-subtle)] text-[var(--ink-secondary)]",
       tag: "01",
     },

@@ -38,9 +38,7 @@ export function AiTrackSection() {
       </div>
 
       <div className="relative p-5 rounded-xl border-2 border-[var(--border-paper)] bg-[var(--surface-subtle)] shadow-[3px_3px_0px_var(--shadow-anchor)]">
-        <div className="absolute -top-3.5 start-6 pointer-events-none">
-          <Tape color="yellow" rotation="slight-left" className="w-20 h-5" />
-        </div>
+        <Tape color="yellow" rotation="slight-left" position="top-left" className="w-20 h-5" />
         <p className="font-sans text-xs sm:text-sm md:text-base leading-relaxed text-[var(--ink-secondary)]">
           {s.intro}
         </p>
@@ -52,9 +50,7 @@ export function AiTrackSection() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         <div className="lg:col-span-6 space-y-6">
           <div className="relative p-5 sm:p-6 rounded-xl border-2 border-[var(--border-paper)] bg-[var(--surface-card)] shadow-[4px_4px_0px_var(--shadow-anchor)]">
-            <div className="absolute -top-3 end-6 pointer-events-none">
-              <PaperClip color="silver" size="sm" />
-            </div>
+            <PaperClip color="silver" size="sm" className="end-6 -top-3.5" />
             <h3 className="font-serif text-sm sm:text-base font-bold text-[var(--ink-primary)] mb-3 flex items-center gap-2">
               <Layers className="w-4 h-4 text-[var(--accent-amber)]" />
               <span>{s.featuresTitle}</span>
@@ -88,9 +84,7 @@ export function AiTrackSection() {
 
         <div className="lg:col-span-6">
           <div className="relative p-6 sm:p-7 rounded-2xl border-2 border-[var(--border-paper)] bg-[var(--surface-card)] shadow-[6px_6px_0px_var(--shadow-anchor)]">
-            <div className="absolute -top-3.5 end-8 pointer-events-none">
-              <Tape color="peach" rotation="slight-right" className="w-24 h-6" />
-            </div>
+            <Tape color="peach" rotation="slight-right" position="top-right" className="w-24 h-5" />
 
             <div className="flex items-center justify-between gap-2 mb-4 pt-1">
               <h3 className="font-serif text-sm sm:text-base font-bold text-[var(--ink-primary)] flex items-center gap-2">

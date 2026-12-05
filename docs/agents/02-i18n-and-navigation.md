@@ -17,6 +17,7 @@ const { dict, t, language, direction, toggleLanguage, href } = useLanguage();
 
 - Prefer `dict.<section>.<key>` for typed access, or `t("section.key")` for dot-path lookup.
 - Never embed Arabic strings or `language === "ar" ? "..." : "..."` text ternaries in `.tsx` files.
+- **Zero Untranslated `t()` Placeholders**: NEVER add a `t("...")` key in a `.tsx`/`.ts` file without immediately adding its real English and Arabic translations in **both** `src/locales/en.json` and `src/locales/ar.json` in the same task. Every `t(...)` or `dict.*` key must resolve to a real string, never a raw key path.
 
 ## Internal Links & Active Route Checks
 

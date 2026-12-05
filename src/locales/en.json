@@ -27,7 +27,8 @@
     "academicAtelier": "Smart Academic Platform",
     "signIn": "Sign In",
     "signUp": "Register",
-    "authButton": "Sign In / Register",
+    "tryApp": "Try Now",
+    "authButton": "Web & Mobile App",
     "readerPass": "Student & Faculty ID",
     "scholarBadge": "Verified Account",
     "signOut": "Sign Out",
@@ -79,7 +80,7 @@
     "badge": "Comprehensive Smart University System • Version 1.0",
     "title": "StudySync",
     "tagline": "Intelligent Integrated Academic Platform for University Journey Management",
-    "description": "A unified academic platform integrating courses, attendance, academic calendar, early risk warnings, and AI-powered career track guidance.",
+    "description": "A unified academic platform combining the Student Portal (attendance & absence, year-work grades, document requests, official Q&A, live course chat, DMs, teammate matcher, room finder, AI Co-Pilot & Focus Hub), Faculty Workspace (courses, QR attendance, grading, rooms, GP supervision), and IT Admin governance.",
     "pitchLabel": "One-Sentence Pitch:",
     "pitchText": "A unified platform that guides the student on what they can study, what best matches their career track, what urgent tasks require action, and alerts them before any academic risk, all within one centralized hub.",
     "pitchDocketNumber": "Platform Vision in One Sentence",
@@ -104,7 +105,8 @@
       }
     },
     "exploreBtn": "Explore System Details",
-    "browseBtn": "Explore How It Works",
+    "tryAppBtn": "Open Web Portal",
+    "browseBtn": "Get Mobile App",
     "printBtn": "System Guide",
     "scopeBtn": "Implementation Scope",
     "quickCatalog": "Quick Navigation",
@@ -241,18 +243,13 @@
         "badge": "Primary User",
         "summary": "The center of the educational experience, equipped with a comprehensive cockpit for academics and career planning.",
         "permissions": [
-          "View enrolled courses with instant access to lectures, lab notes, and resources.",
-          "Track announcements per course and receive real-time updates upon publishing.",
-          "Check in via dynamic rotating QR code scanning during lectures and lab sections.",
-          "Monitor personal attendance rates and remaining allowed absences before deprivation.",
-          "Inspect grades and assessment breakdowns immediately after professor accreditation.",
-          "Receive proactive early academic warnings when attendance or scores dip.",
-          "Track milestones, quiz dates, midterm schedules, and assignment deadlines.",
-          "Create private tasks, rich notes, and attachments in their secure personal workspace.",
-          "Select desired career tracks and receive tailored course recommendations.",
-          "Generate concise summaries and flashcard practice questions directly from lecture files using AI.",
-          "Obtain an automated, adaptive study schedule aligned with academic deadlines.",
-          "Receive curated notifications for external internships, hackathons, and certified workshops."
+          "Access one unified Student Portal: course channels, interactive polls, team invites, meetup RSVPs, binding team votes, and direct messages with voice notes.",
+          "Track Attendance & Absence via dynamic rotating QR code scanning before the 75% deprivation threshold.",
+          "Inspect Year-Work Grades, submit Official Document Requests, and ask Official Q&A directly from your student workspace.",
+          "View your Official Academic Record (Academic ID, National ID, GPA, credits, standing) combined right inside your Profile.",
+          "Find teammates via Teammate Matcher, check available Rooms & Study Spaces, and read peer Course Reviews.",
+          "Use AI Co-Pilot, AI Focus Hub, and AI Tutor for lecture summaries, flashcards, and adaptive study schedules.",
+          "Explore Campus Lost & Found, Career Track milestones, and curated internships or hackathons."
         ]
       },
       {
@@ -286,16 +283,15 @@
       },
       {
         "id": "admin",
-        "name": "Academic Administrator",
-        "enName": "Academic Administrator",
+        "name": "IT Administrator",
+        "enName": "IT Admin",
         "badge": "Governance & Oversight",
-        "summary": "Administers degree plans, reviews machine-learning track classifications (HITL), and accredits opportunities.",
+        "summary": "Oversees system-wide portal access, role permissions, campus moderation, and academic compliance.",
         "permissions": [
-          "Configure degree requirements, credit hour limits, and prerequisite/corequisite rules.",
-          "Audit and approve ML-generated course-to-career-track mappings (Human-In-The-Loop).",
-          "Verify and publish external internship and hackathon opportunities.",
-          "Issue formal academic warning letters and deprivation notices for critical attendance deficits.",
-          "Import/export student grade books and synchronize with university SIS infrastructure."
+          "Manage user roles and switch seamlessly between Student and Faculty portals for verification.",
+          "Configure academic terms, department rules, and platform-wide governance settings.",
+          "Audit external opportunities, official announcements, and moderation logs.",
+          "Monitor system health, bilingual support, and student data privacy compliance."
         ]
       }
     ]
@@ -430,7 +426,7 @@
         "id": "critical",
         "name": "Critical Risk",
         "condition": "Attendance ≤ 75% (exceeded deprivation limit) or failing initial exam scores",
-        "message": "Permissible absence limit exceeded. Contact your academic advisor immediately.",
+        "message": "Permissible absence limit exceeded. Submit an official excuse or contact your course instructor immediately.",
         "badgeClass": "bg-rose-500/20 text-rose-700 dark:text-rose-300 border-rose-500"
       }
     ],
@@ -710,7 +706,7 @@
           "Student misses lecture session",
           "Attendance percentage updates in real time",
           "Threshold approaches critical 75% limit",
-          "Proactive alert dispatched to student and advisor",
+          "Proactive alert dispatched to student and course instructor",
           "Opportunity provided to submit excuse before deprivation"
         ]
       },
@@ -1138,8 +1134,8 @@
     "warningBadge": "Warning • Approaching Deprivation Limit",
     "warningAction": "Proactive caution: Exactly 1 more absence will breach safe thresholds. Automated nudge dispatched.",
     "criticalBadge": "Critical • Course Deprivation Risk",
-    "criticalAction": "Immediate intervention required! Attendance below 75% threshold. Proactive escalation sent to academic advisor.",
-    "advisorProtocol": "Automated Academic Advisor Intervention Dispatch",
+    "criticalAction": "Immediate intervention required! Attendance below 75% threshold. Proactive alert sent to student and course instructor.",
+    "advisorProtocol": "Automated Instructor & Student Affairs Escalation",
     "reset": "Reset Default Scenario"
   },
   "academicHeatmap": {
@@ -1170,120 +1166,216 @@
     "less": "Less",
     "more": "More"
   },
+  "platformShowcase": {
+    "title": "Everything in One Academic Desk",
+    "subtitle": "Built around how students, professors, and TAs actually work — organized by feature tab or grouped per course in My Courses.",
+    "stamp": "LIVE IN STUDYSYNC APP",
+    "ctaPrompt": "Want to explore these workspaces hands-on?",
+    "moreBtn": "See Academics & Courses",
+    "cards": [
+      {
+        "id": "my-courses",
+        "tag": "COURSE-FIRST",
+        "title": "My Courses & Materials",
+        "desc": "Switch between standalone tabs or browse everything per course — lectures, labs, past exams, assignments, and grades together.",
+        "highlight": "Student + Faculty"
+      },
+      {
+        "id": "chat",
+        "tag": "COLLABORATION",
+        "title": "Interactive Course Chat & DMs",
+        "desc": "Channel polls, team invites, join requests, meetup RSVPs, binding team votes, and direct messages with voice notes.",
+        "highlight": "Real-time Cards"
+      },
+      {
+        "id": "copilot",
+        "tag": "DUAL RAG",
+        "title": "Unified AI Co-Pilot",
+        "desc": "Ask study questions grounded in uploaded course PDFs or ask about 75% attendance rules and document procedures in one chat.",
+        "highlight": "Materials + Bylaws"
+      },
+      {
+        "id": "grades-docs",
+        "tag": "ACADEMIC RECORD",
+        "title": "Attendance, Grades & Docs",
+        "desc": "Track attendance, year-work marks, official document requests, Official Q&A, and your official record inside your Profile.",
+        "highlight": "No SIS Clutter"
+      },
+      {
+        "id": "campus-tools",
+        "tag": "CAMPUS LIFE",
+        "title": "Teammate Matcher & Rooms",
+        "desc": "Find project partners, check available study rooms and halls, read course reviews, and browse Campus Lost & Found.",
+        "highlight": "Peer + Spaces"
+      },
+      {
+        "id": "faculty",
+        "tag": "TEACHING",
+        "title": "Faculty & GP Supervision",
+        "desc": "Professors and TAs manage course workspaces, QR sessions, grading, GP supervision, and display office hours on their profile.",
+        "highlight": "Professor + TA"
+      }
+    ]
+  },
+  "academicSafety": {
+    "title": "Stay Ahead of Attendance & Year-Work",
+    "subtitle": "Clear visibility into your lecture attendance, remaining allowed absences under the 75% rule, and year-work breakdown.",
+    "stamp": "75% SAFETY SHIELD",
+    "ledgerTitle": "Course Attendance & Standing",
+    "ledgerSubtitle": "Live threshold status across your enrolled courses",
+    "footerNote": "Need an excuse or clarification? Submit supporting documents in Attendance or ask in Official Q&A.",
+    "steps": [
+      {
+        "title": "Verify In-Class Attendance",
+        "desc": "Check in during lectures and lab sections using rotating session codes so every attended session is recorded immediately."
+      },
+      {
+        "title": "Monitor the 75% Threshold",
+        "desc": "See your exact absence percentage and how many sessions remain before crossing the 25% deprivation limit."
+      },
+      {
+        "title": "Track Year-Work & Submit Excuses",
+        "desc": "Review midterm, quiz, and practical marks alongside attendance, and submit official excuses or document requests in one place."
+      }
+    ],
+    "courses": [
+      {
+        "code": "CS301",
+        "name": "Advanced Algorithms",
+        "meta": "12 / 13 lectures • Year-work: 44 / 50",
+        "badge": "Safe (8%)" ,
+        "status": "safe"
+      },
+      {
+        "code": "AI304",
+        "name": "Deep Learning & Neural Nets",
+        "meta": "11 / 12 lectures • Year-work: 42 / 50",
+        "badge": "Safe (8%)",
+        "status": "safe"
+      },
+      {
+        "code": "IS305",
+        "name": "Cloud Database Systems",
+        "meta": "9 / 12 lectures • 1 absence left",
+        "badge": "Warning (25%)",
+        "status": "warning"
+      }
+    ]
+  },
   "interactiveDrawer": {
-    "title": "Core Platform Engines: Smart Tools for Your Semester",
-    "subtitle": "Four practical engines built to resolve everyday university friction:",
-    "drawerLink": "Explore all engines",
-    "activeSpec": "LIVE PREVIEW",
+    "title": "Core Platform Workspaces: Built for Your Semester",
+    "subtitle": "Four unified workspaces replacing scattered chats, PDFs, and paper trackers:",
+    "drawerLink": "Explore full ecosystem",
+    "activeSpec": "IN LIVE APP",
     "openSpec": "Explore Feature Details",
-    "versionStamp": "StudySync Campus Platform",
+    "versionStamp": "StudySync Unified Platform",
     "modules": {
       "attendance": {
-        "title": "Dynamic QR & Anti-Proxy Engine",
-        "category": "Security & Attendance",
-        "subtitle": "rotating tokens, location perimeter, proxy mitigation",
-        "description": "A military-grade dynamic QR session engine rotating every 15 seconds. Prevents attendance proxy fraud via screen recording, screenshot forwarding, or off-campus proxy check-ins.",
-        "diagramLabel": "Dynamic QR Verification Flow",
+        "title": "My Courses & Unified Student Hub",
+        "category": "Course-First Workspace",
+        "subtitle": "every course's materials, grades & tasks in one place",
+        "description": "Browse your semester either by standalone feature tab or grouped by course inside My Courses — combining lecture PDFs, assignments, attendance counts, year-work grades, and course chat.",
+        "diagramLabel": "Included in Every Course Workspace",
         "metrics": [
           {
-            "label": "Rotation Cycle",
-            "value": "15s"
+            "label": "Lectures, labs & past exams organized by course",
+            "value": "Materials"
           },
           {
-            "label": "Fraud Attempt Rate",
-            "value": "<0.01%"
+            "label": "Year-work breakdown, quizzes & midterm marks",
+            "value": "Grades"
           },
           {
-            "label": "Check-in Latency",
-            "value": "320ms"
+            "label": "Official document requests & Official Q&A",
+            "value": "Requests & Q&A"
           }
         ],
         "tags": [
-          "Security",
-          "WebSockets",
-          "Geo-Fencing",
-          "Zero-Proxy"
+          "My Courses",
+          "Materials",
+          "Year-Work Grades",
+          "Official Q&A"
         ]
       },
       "risk": {
-        "title": "Rules-Based Early Risk Matrix",
-        "category": "Predictive Analytics",
-        "subtitle": "three-tier warning trigger, priority weighting equation",
-        "description": "Calculates composite Priority Score across attendance deprivation limits and grade dipping. Automatically triggers proactive nudges to students and academic advisors before formal course deprivation.",
-        "diagramLabel": "Early Risk Calculation Flow",
+        "title": "Smart Attendance & 75% Risk Shield",
+        "category": "QR Check-In & Early Alerts",
+        "subtitle": "rotating QR tokens, live absence counter, 75% safety rule",
+        "description": "Verify lecture and section attendance with 15-second rotating QR codes and geofence checks, while tracking your remaining allowed absences before reaching the 25% deprivation limit.",
+        "diagramLabel": "Attendance & Early Warning Flow",
         "metrics": [
           {
-            "label": "Warning Tiers",
-            "value": "3 Levels"
+            "label": "Auto-rotating QR + location check prevents proxy signing",
+            "value": "15s QR Cycle"
           },
           {
-            "label": "Intervention Lead",
-            "value": "3 Weeks"
+            "label": "Live tracking against the 75% minimum threshold",
+            "value": "3 Warning Tiers"
           },
           {
-            "label": "False Positive",
-            "value": "0.2%"
+            "label": "Submit medical or official excuses with attachments",
+            "value": "Excuse Upload"
           }
         ],
         "tags": [
-          "Risk Matrix",
-          "Rules Engine",
-          "Early Alert",
-          "FERPA Safe"
+          "QR Attendance",
+          "75% Rule",
+          "Early Warning",
+          "Geo-Check"
         ]
       },
       "recommender": {
-        "title": "ML Career Track Recommender",
-        "category": "Machine Learning",
-        "subtitle": "k-NN profile matching, course-track synergy matrix",
-        "description": "Matches student academic strengths, past elective performance, and career aspirations with market-aligned course tracks (AI, Full-Stack, Cyber, Cloud, Embedded).",
-        "diagramLabel": "Career Track Skill Matching Flow",
+        "title": "Unified AI Co-Pilot (Materials + Regulations)",
+        "category": "Dual RAG Assistant",
+        "subtitle": "course slides RAG + university bylaws & procedures in one chat",
+        "description": "Ask study questions grounded in your course's uploaded lectures and labs, or ask about university attendance rules, medical excuses, and document request procedures in the exact same chat.",
+        "diagramLabel": "Dual-Source Grounded RAG",
         "metrics": [
           {
-            "label": "Match Precision",
-            "value": "96.4%"
+            "label": "Cites uploaded lecture slides, labs & past exams",
+            "value": "Materials RAG"
           },
           {
-            "label": "Career Profiles",
-            "value": "12 Tracks"
+            "label": "Answers 75% rules, excuses & document workflows",
+            "value": "Bylaws RAG"
           },
           {
-            "label": "Catalog Synergies",
-            "value": "140+ Nodes"
+            "label": "Supports photos, PDFs, and voice questions",
+            "value": "Multimodal"
           }
         ],
         "tags": [
-          "k-NN",
-          "Content Filtering",
-          "Career DAG",
-          "Market Sync"
+          "Materials RAG",
+          "Regulations RAG",
+          "AI Focus Hub",
+          "AI Tutor"
         ]
       },
       "tools": {
-        "title": "AI Academic Companion & Summarizer",
-        "category": "Generative AI",
-        "subtitle": "lecture summarizer, diagnostic quizzes, adaptive planner",
-        "description": "Generates structured lecture takeaways, flashcards, and diagnostic exam prep questions straight from accredited course lecture slides.",
-        "diagramLabel": "Slide Summarization & Quiz Flow",
+        "title": "Course Chat, Rooms & Faculty Workspace",
+        "category": "Collaboration & Teaching",
+        "subtitle": "interactive chat cards, teammate matcher, rooms & GP supervision",
+        "description": "Collaborate in course channels with polls, team invites, meetup RSVPs, and binding votes, find open study rooms, and give professors & TAs a dedicated workspace with GP supervision.",
+        "diagramLabel": "Campus & Faculty Collaboration",
         "metrics": [
           {
-            "label": "Summarization Speed",
-            "value": "4.2s"
+            "label": "Polls, team invites, join requests & voice DMs",
+            "value": "Rich Chat"
           },
           {
-            "label": "Question Diversity",
-            "value": "MCQ + Short"
+            "label": "Find project partners and free campus study rooms",
+            "value": "Matcher & Rooms"
           },
           {
-            "label": "Syllabus Grounding",
-            "value": "100%"
+            "label": "Course grading, QR sessions, GP & office-hours mark",
+            "value": "Faculty Portal"
           }
         ],
         "tags": [
-          "RAG Engine",
-          "Doc Parser",
-          "Flashcards",
-          "Exam Prep"
+          "Course Chat",
+          "Teammate Matcher",
+          "Rooms",
+          "GP Supervision"
         ]
       }
     }
@@ -1362,6 +1454,7 @@
       "terms": "Academic Terms of Service",
       "signIn": "Scholar Sign In",
       "signUp": "Create Academic Profile",
+      "tryApp": "Launch StudySync App",
       "pilot": "Request Campus Pilot",
       "whitepaper": "Ecosystem Dossier"
     },
@@ -1495,18 +1588,39 @@
       {
         "id": "ai-ethics",
         "question": "How are AI career recommendations validated to prevent algorithmic bias?",
-        "answer": "StudySync enforces Human-in-the-Loop (HITL) academic oversight. AI track recommendations never lock a student curriculum autonomously; every suggestion requires verification by the faculty academic advisor before formal enrollment."
+        "answer": "StudySync enforces Human-in-the-Loop (HITL) academic oversight. AI track recommendations never lock a student curriculum autonomously; every suggestion serves as explainable guidance reviewed by faculty."
       }
     ]
   },
   "finalCta": {
-    "title": "Deploy StudySync Across Your Academic Campus",
-    "subtitle": "Unify courses, smart attendance, AI career advising, and stakeholder communications in one tactile academic atelier.",
-    "stamp": "ACADEMIC ADMISSIONS 2026",
-    "pilotBtn": "Request University Campus Pilot",
-    "studentBtn": "Enter Scholar Workspace",
-    "guarantee": "Zero IT Friction • LTI 1.3 Compatible • Instant Student Provisioning",
-    "note": "Officially reviewed for university departments, colleges, and higher education institutions."
+    "title": "Use StudySync on Web & Mobile",
+    "subtitle": "Access the full web portal across all campus roles, or use the dedicated mobile app built specifically for students.",
+    "stamp": "WEB PORTAL & STUDENT MOBILE APP",
+    "webBadge": "ALL ROLES • BROWSER",
+    "webTitle": "StudySync Web Portal",
+    "webDesc": "Full desktop and mobile-web workspace for Students, Professors, Teaching Assistants, and IT Admins.",
+    "webPoints": [
+      "Unified Student Portal (My Courses, Chat, Grades, Docs & AI Co-Pilot)",
+      "Faculty Course Workspaces, Grading, Rooms & GP Supervision",
+      "Role switching and sign-in handled directly in the portal"
+    ],
+    "webBtn": "Open Web Portal",
+    "mobileBadge": "STUDENTS ONLY • iOS & ANDROID",
+    "mobileTitle": "StudySync Student Mobile App",
+    "mobileDesc": "A fast pocket companion designed exclusively for students on campus.",
+    "mobilePoints": [
+      "Instant QR lecture & section attendance check-in",
+      "Real-time class alerts, deadlines & 75% absence warnings",
+      "Course chat, DMs, and quick materials & AI Co-Pilot access"
+    ],
+    "androidBtn": "Android APK / Play",
+    "iosBtn": "iOS / Web App",
+    "tryAppBtn": "Open Web Portal",
+    "exploreBtn": "Explore Full Ecosystem",
+    "pilotBtn": "Open Web Portal",
+    "studentBtn": "Student Mobile App",
+    "guarantee": "Web Portal (All Roles) • Mobile App (Students Only)",
+    "note": "Bilingual EN/AR • Light & Dark Academic Atelier"
   },
   "meta": {
     "title": "StudySync | Comprehensive Smart Academic Platform",

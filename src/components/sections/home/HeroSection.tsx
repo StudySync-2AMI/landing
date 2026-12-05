@@ -3,6 +3,7 @@
 import React from "react";
 import { LocalizedLink as Link } from "@/components/ui/navigation/LocalizedLink";
 import { useLanguage } from "@/context/LanguageContext";
+import { APP_URL } from "@/lib/siteConfig";
 import { SketchUnderline, Highlight, ConstellationOrbit, AnnotationPointer } from "@/ui";
 import {
   BookMarked,
@@ -63,20 +64,32 @@ export function HeroSection() {
           {/* Scrapbook CTA Buttons with Bulletproof Contrast */}
           <div className="flex flex-wrap items-center gap-3.5 sm:gap-4 pt-2">
             <a
-              href="#story"
+              href={APP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="group scrapbook-btn bg-[#E86A46] text-white hover:bg-[#D45936] dark:bg-[#E86A46] dark:hover:bg-[#D45936] border-2 border-[var(--border-paper)] dark:border-[#FF8A65] text-sm sm:text-base px-5 py-3 shadow-[4px_4px_0px_var(--shadow-anchor)] dark:shadow-[4px_4px_0px_#0A0D12] active:translate-x-0.5 active:translate-y-0.5 active:shadow-[2px_2px_0px_var(--shadow-anchor)]"
             >
               <span className="font-serif font-bold text-white">
+                {hero.tryAppBtn}
+              </span>
+              <ArrowUpRight className="w-4 h-4 text-white shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 rtl:-scale-x-100" />
+            </a>
+
+            <a
+              href="#get-app"
+              className="group scrapbook-btn bg-[var(--surface-card)] dark:bg-[#18212D] text-[#1E3A5F] dark:text-[#90CDF4] hover:bg-[var(--surface-subtle)] dark:hover:bg-[#232D3B] hover:text-[var(--ink-primary)] dark:hover:text-[#FFFFFF] border-2 border-[var(--border-paper)] dark:border-[#3E4A5C] text-sm sm:text-base px-5 py-3 shadow-[4px_4px_0px_var(--shadow-anchor)] dark:shadow-[4px_4px_0px_#0A0D12] active:translate-x-0.5 active:translate-y-0.5 active:shadow-[2px_2px_0px_var(--shadow-anchor)]"
+            >
+              <span className="font-serif font-bold">
                 {hero.browseBtn}
               </span>
-              <ArrowRight className="w-4 h-4 text-white shrink-0 transition-transform group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1" />
+              <ArrowRight className="w-4 h-4 shrink-0 transition-transform group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1" />
             </a>
 
             <button
               onClick={() => window.print()}
-              className="group scrapbook-btn bg-[var(--surface-card)] dark:bg-[#18212D] text-[#1E3A5F] dark:text-[#90CDF4] hover:bg-[var(--surface-subtle)] dark:hover:bg-[#232D3B] hover:text-[var(--ink-primary)] dark:hover:text-[#FFFFFF] border-2 border-[var(--border-paper)] dark:border-[#3E4A5C] text-sm sm:text-base px-5 py-3 shadow-[4px_4px_0px_var(--shadow-anchor)] dark:shadow-[4px_4px_0px_#0A0D12] active:translate-x-0.5 active:translate-y-0.5 active:shadow-[2px_2px_0px_var(--shadow-anchor)]"
+              className="group scrapbook-btn bg-[var(--surface-subtle)] dark:bg-[#141B24] text-[var(--ink-secondary)] hover:text-[var(--ink-primary)] border-2 border-[var(--border-paper)] dark:border-[#3E4A5C] text-sm px-4 py-3 shadow-[3px_3px_0px_var(--shadow-anchor)] dark:shadow-[3px_3px_0px_#0A0D12] active:translate-x-0.5 active:translate-y-0.5"
             >
-              <FileText className="w-4 h-4 text-[#1E3A5F] dark:text-[#90CDF4] shrink-0" />
+              <FileText className="w-4 h-4 shrink-0" />
               <span className="font-serif font-bold">{hero.printBtn}</span>
             </button>
           </div>
