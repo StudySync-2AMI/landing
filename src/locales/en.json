@@ -80,7 +80,7 @@
     "badge": "Comprehensive Smart University System • Version 1.0",
     "title": "StudySync",
     "tagline": "Intelligent Integrated Academic Platform for University Journey Management",
-    "description": "A unified academic platform combining the Student Portal (attendance & absence, year-work grades, document requests, official Q&A, live course chat, DMs, teammate matcher, room finder, AI Co-Pilot & Focus Hub), Faculty Workspace (courses, QR attendance, grading, rooms, GP supervision), and IT Admin governance.",
+    "description": "A unified academic platform combining the Student Portal (My Courses with materials, assignments, attendance & grades, AI Co-Pilot, timetable & document requests), Faculty Workspace (courses, QR attendance, grading, rooms, GP supervision), and IT Admin governance.",
     "pitchLabel": "One-Sentence Pitch:",
     "pitchText": "A unified platform that guides the student on what they can study, what best matches their career track, what urgent tasks require action, and alerts them before any academic risk, all within one centralized hub.",
     "pitchDocketNumber": "Platform Vision in One Sentence",
@@ -243,13 +243,10 @@
         "badge": "Primary User",
         "summary": "The center of the educational experience, equipped with a comprehensive cockpit for academics and career planning.",
         "permissions": [
-          "Access one unified Student Portal: course channels, interactive polls, team invites, meetup RSVPs, binding team votes, and direct messages with voice notes.",
+          "Access one unified My Courses hub: lecture materials, assignments, attendance, and year-work grades per subject.",
           "Track Attendance & Absence via dynamic rotating QR code scanning before the 75% deprivation threshold.",
-          "Inspect Year-Work Grades, submit Official Document Requests, and ask Official Q&A directly from your student workspace.",
-          "View your Official Academic Record (Academic ID, National ID, GPA, credits, standing) combined right inside your Profile.",
-          "Find teammates via Teammate Matcher, check available Rooms & Study Spaces, and read peer Course Reviews.",
-          "Use AI Co-Pilot, AI Focus Hub, and AI Tutor for lecture summaries, flashcards, and adaptive study schedules.",
-          "Explore Campus Lost & Found, Career Track milestones, and curated internships or hackathons."
+          "Submit Official Document Requests and view your Official Academic Record inside your Profile.",
+          "Use the Unified AI Co-Pilot (Course Materials + Regulations RAG) for study help, 75% rules, and document procedures."
         ]
       },
       {
@@ -1182,10 +1179,10 @@
       },
       {
         "id": "chat",
-        "tag": "COLLABORATION",
-        "title": "Interactive Course Chat & DMs",
-        "desc": "Channel polls, team invites, join requests, meetup RSVPs, binding team votes, and direct messages with voice notes.",
-        "highlight": "Real-time Cards"
+        "tag": "TIMETABLE",
+        "title": "Unified Class Timetable",
+        "desc": "View all your lectures, lab sections, halls, and weekly deadlines in one clean academic schedule.",
+        "highlight": "Student Portal"
       },
       {
         "id": "copilot",
@@ -1203,10 +1200,10 @@
       },
       {
         "id": "campus-tools",
-        "tag": "CAMPUS LIFE",
-        "title": "Teammate Matcher & Rooms",
-        "desc": "Find project partners, check available study rooms and halls, read course reviews, and browse Campus Lost & Found.",
-        "highlight": "Peer + Spaces"
+        "tag": "SCHEDULE & DOCS",
+        "title": "Timetable & Document Requests",
+        "desc": "Check your weekly class timetable and submit official document requests without clutter.",
+        "highlight": "Student Portal"
       },
       {
         "id": "faculty",
@@ -1223,7 +1220,7 @@
     "stamp": "75% SAFETY SHIELD",
     "ledgerTitle": "Course Attendance & Standing",
     "ledgerSubtitle": "Live threshold status across your enrolled courses",
-    "footerNote": "Need an excuse or clarification? Submit supporting documents in Attendance or ask in Official Q&A.",
+    "footerNote": "Need an excuse or regulation answer? Submit supporting documents in Attendance or ask the AI Co-Pilot.",
     "steps": [
       {
         "title": "Verify In-Class Attendance",
@@ -1600,7 +1597,7 @@
     "webTitle": "StudySync Web Portal",
     "webDesc": "Full desktop and mobile-web workspace for Students, Professors, Teaching Assistants, and IT Admins.",
     "webPoints": [
-      "Unified Student Portal (My Courses, Chat, Grades, Docs & AI Co-Pilot)",
+      "Unified Student Portal (My Courses, Grades, Docs & AI Co-Pilot)",
       "Faculty Course Workspaces, Grading, Rooms & GP Supervision",
       "Role switching and sign-in handled directly in the portal"
     ],
@@ -1611,7 +1608,7 @@
     "mobilePoints": [
       "Instant QR lecture & section attendance check-in",
       "Real-time class alerts, deadlines & 75% absence warnings",
-      "Course chat, DMs, and quick materials & AI Co-Pilot access"
+      "Timetable, grades, and quick materials & AI Co-Pilot access"
     ],
     "androidBtn": "Android APK / Play",
     "iosBtn": "iOS / Web App",
