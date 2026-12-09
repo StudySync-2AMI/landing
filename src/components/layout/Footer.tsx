@@ -36,8 +36,17 @@ export function Footer() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start pb-10 border-b-2 border-dashed border-[var(--border-paper)]/25">
           <div className="lg:col-span-6 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-xl bg-[var(--surface-subtle)] border-2 border-[var(--border-paper)] text-[var(--accent-oxford)] flex items-center justify-center font-bold shadow-[2px_2px_0px_var(--shadow-anchor)]">
-                <BookOpen className="w-5 h-5" />
+              <div className="w-10 h-10 rounded-xl bg-[var(--surface-subtle)] border-2 border-[var(--border-paper)] flex items-center justify-center p-1.5 shadow-[2px_2px_0px_var(--shadow-anchor)]">
+                <img
+                  src="/logo_light.png"
+                  alt="StudySync"
+                  className="w-full h-full object-contain dark:hidden"
+                />
+                <img
+                  src="/logo_dark.png"
+                  alt="StudySync"
+                  className="w-full h-full object-contain hidden dark:block"
+                />
               </div>
               <div>
                 <span className="font-serif text-2xl font-black tracking-tight text-[var(--ink-primary)]">

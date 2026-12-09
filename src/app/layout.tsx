@@ -64,6 +64,10 @@ export const metadata: Metadata = {
   authors: [{ name: "StudySync Team" }],
   creator: "StudySync",
   publisher: "StudySync",
+  icons: {
+    icon: "/app_logo.png",
+    apple: "/app_logo.png",
+  },
   openGraph: {
     title: arLocale.meta.title,
     description: arLocale.meta.ogDescription,

@@ -49,7 +49,17 @@ export function Header() {
                 </svg>
               </div>
 
-              <div className="flex items-baseline gap-1 sm:gap-1.5">
+              <div className="flex items-center gap-2">
+                <img
+                  src="/logo_light.png"
+                  alt="StudySync"
+                  className="w-7 h-7 sm:w-8 sm:h-8 object-contain dark:hidden"
+                />
+                <img
+                  src="/logo_dark.png"
+                  alt="StudySync"
+                  className="w-7 h-7 sm:w-8 sm:h-8 object-contain hidden dark:block"
+                />
                 <span className="font-serif text-xl sm:text-2xl md:text-3xl font-black tracking-tight text-[var(--ink-primary)]">
                   StudySync
                 </span>
