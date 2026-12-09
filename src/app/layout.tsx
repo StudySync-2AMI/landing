@@ -65,8 +65,11 @@ export const metadata: Metadata = {
   creator: "StudySync",
   publisher: "StudySync",
   icons: {
-    icon: "/app_logo.png",
-    apple: "/app_logo.png",
+    icon: [
+      { url: "/logo_light.png", media: "(prefers-color-scheme: light)" },
+      { url: "/logo_dark.png", media: "(prefers-color-scheme: dark)" },
+    ],
+    apple: "/logo_light.png",
   },
   openGraph: {
     title: arLocale.meta.title,
